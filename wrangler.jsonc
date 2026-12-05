@@ -1,0 +1,10 @@
+// Cloudflare Workers แบบไฟล์ static ล้วน (npx wrangler deploy) · docs/deploy-cloudflare.md
+{
+  // ต้องตรงกับ Project name บน Cloudflare
+  "name": "spinepeak-frontend-demo",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}

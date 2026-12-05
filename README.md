@@ -33,5 +33,5 @@ public/         โลโก้และรูปครู
 ```
 
 - แก้ข้อมูลคอร์ส / เซ็ต: ดู `docs/content.md`
-- ขึ้นเว็บบน Cloudflare Pages และ env ที่ต้องตั้ง: ดู `docs/deploy-cloudflare.md`
+- ขึ้นเว็บบน Cloudflare Workers และ env ที่ต้องตั้ง: ดู `docs/deploy-cloudflare.md`
 - คำศัพท์ของโปรเจกต์: ดู `CONTEXT.md`
