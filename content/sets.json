@@ -10,7 +10,8 @@
     "courseSlugs": [
       "primary-science-p4",
       "primary-exercise-p4"
-    ]
+    ],
+    "coverImage": "/sets/primary-p4-bundle.png"
   },
   {
     "code": "PR-02",
@@ -23,7 +24,8 @@
     "courseSlugs": [
       "primary-science-p5",
       "primary-exercise-p5"
-    ]
+    ],
+    "coverImage": "/sets/primary-p5-bundle.png"
   },
   {
     "code": "PR-03",
@@ -36,7 +38,8 @@
     "courseSlugs": [
       "primary-science-p6",
       "primary-exercise-p6"
-    ]
+    ],
+    "coverImage": "/sets/primary-p6-bundle.png"
   },
   {
     "code": "PR-04",
@@ -50,7 +53,8 @@
       "primary-exercise-p4",
       "primary-exercise-p5",
       "primary-exercise-p6"
-    ]
+    ],
+    "coverImage": "/sets/primary-exercise-p4-p6-bundle.png"
   },
   {
     "code": "PR-05",
@@ -64,7 +68,8 @@
       "primary-science-p4",
       "primary-science-p5",
       "primary-science-p6"
-    ]
+    ],
+    "coverImage": "/sets/primary-science-p4-p6-bundle.png"
   },
   {
     "code": "PR-06",
@@ -81,7 +86,8 @@
       "primary-exercise-p4",
       "primary-exercise-p5",
       "primary-exercise-p6"
-    ]
+    ],
+    "coverImage": "/sets/primary-complete-p4-p6-bundle.png"
   },
   {
     "code": "PR-07",
@@ -99,7 +105,8 @@
       "primary-exercise-p5",
       "primary-exercise-p6",
       "m1-entrance-science-regular"
-    ]
+    ],
+    "coverImage": "/sets/m1-entrance-regular-complete-bundle.png"
   },
   {
     "code": "PR-08",
@@ -117,7 +124,8 @@
       "primary-exercise-p5",
       "primary-exercise-p6",
       "m1-entrance-science-special"
-    ]
+    ],
+    "coverImage": "/sets/m1-entrance-special-complete-bundle.png"
   },
   {
     "code": "PR-09",
@@ -132,7 +140,8 @@
       "primary-exercise-p5",
       "primary-exercise-p6",
       "m1-entrance-science-regular"
-    ]
+    ],
+    "coverImage": "/sets/m1-entrance-regular-practice-bundle.png"
   },
   {
     "code": "PR-10",
@@ -147,7 +156,8 @@
       "primary-exercise-p5",
       "primary-exercise-p6",
       "m1-entrance-science-special"
-    ]
+    ],
+    "coverImage": "/sets/m1-entrance-special-practice-bundle.png"
   },
   {
     "code": "JH-01",
@@ -164,7 +174,8 @@
       "foundation-science-m2-term-2",
       "foundation-science-m3-term-1",
       "foundation-science-m3-term-2"
-    ]
+    ],
+    "coverImage": "/sets/foundation-science-m1-m3-bundle.png"
   },
   {
     "code": "JH-02",
@@ -183,7 +194,8 @@
       "foundation-science-m3-term-2",
       "m4-entrance-smte-science",
       "nat-junior-science"
-    ]
+    ],
+    "coverImage": "/sets/foundation-science-smte-nat-bundle.png"
   },
   {
     "code": "JH-03",
@@ -202,7 +214,8 @@
       "foundation-science-m3-term-2",
       "nat-junior-science",
       "triam-udom-m4-biology"
-    ]
+    ],
+    "coverImage": "/sets/m4-entrance-special-bundle.png"
   },
   {
     "code": "JH-04",
@@ -221,7 +234,8 @@
       "foundation-science-m3-term-2",
       "nat-junior-science",
       "onet-m3-science"
-    ]
+    ],
+    "coverImage": "/sets/m4-entrance-regular-bundle.png"
   },
   {
     "code": "JH-05",
@@ -235,7 +249,8 @@
       "m4-entrance-smte-science",
       "nat-junior-science",
       "onet-m3-science"
-    ]
+    ],
+    "coverImage": "/sets/smte-nat-onet-bundle.png"
   },
   {
     "code": "JH-06",
@@ -250,7 +265,8 @@
       "nat-junior-science",
       "onet-m3-science",
       "triam-udom-m4-biology"
-    ]
+    ],
+    "coverImage": "/sets/smte-nat-onet-triam-udom-bundle.png"
   },
   {
     "code": "HS-01",
@@ -267,7 +283,8 @@
       "foundation-biology-m5-term-2",
       "foundation-biology-m6-term-1",
       "foundation-biology-m6-term-2"
-    ]
+    ],
+    "coverImage": "/sets/foundation-biology-m4-m6-bundle.png"
   },
   {
     "code": "HS-02",
@@ -285,7 +302,8 @@
       "foundation-biology-m6-term-1",
       "foundation-biology-m6-term-2",
       "assistant-teacher-biology"
-    ]
+    ],
+    "coverImage": "/sets/foundation-biology-assistant-teacher-bundle.png"
   },
   {
     "code": "NAT-01",
@@ -299,7 +317,8 @@
       "nat-senior-biology",
       "nat-senior-chemistry",
       "nat-senior-physics"
-    ]
+    ],
+    "coverImage": "/sets/nat-senior-bundle.png"
   },
   {
     "code": "POSN-01",
@@ -314,7 +333,8 @@
       "posn-biology-66",
       "posn-biology-67",
       "posn-biology-68"
-    ]
+    ],
+    "coverImage": "/sets/posn-biology-61-68-bundle.png"
   },
   {
     "code": "POSN-02",
@@ -335,7 +355,8 @@
       "posn-biology-66",
       "posn-biology-67",
       "posn-biology-68"
-    ]
+    ],
+    "coverImage": "/sets/foundation-biology-posn-bundle.png"
   },
   {
     "code": "AL-01",
@@ -349,7 +370,8 @@
       "a-level-biology-64-66",
       "a-level-biology-67",
       "a-level-biology-68"
-    ]
+    ],
+    "coverImage": "/sets/a-level-biology-64-68-bundle.png"
   },
   {
     "code": "AL-02",
@@ -369,7 +391,8 @@
       "a-level-biology-64-66",
       "a-level-biology-67",
       "a-level-biology-68"
-    ]
+    ],
+    "coverImage": "/sets/foundation-biology-a-level-bundle.png"
   },
   {
     "code": "NS-01",
@@ -384,7 +407,8 @@
       "netsat-biology-66",
       "netsat-biology-67",
       "netsat-biology-68"
-    ]
+    ],
+    "coverImage": "/sets/netsat-biology-65-68-bundle.png"
   },
   {
     "code": "NS-02",
@@ -405,7 +429,8 @@
       "netsat-biology-66",
       "netsat-biology-67",
       "netsat-biology-68"
-    ]
+    ],
+    "coverImage": "/sets/foundation-biology-netsat-bundle.png"
   },
   {
     "code": "BC-01",
@@ -418,7 +443,8 @@
     "courseSlugs": [
       "biocontest",
       "biocontest-otter"
-    ]
+    ],
+    "coverImage": "/sets/biocontest-bundle.png"
   },
   {
     "code": "BC-02",
@@ -437,6 +463,7 @@
       "foundation-biology-m6-term-2",
       "biocontest",
       "biocontest-otter"
-    ]
+    ],
+    "coverImage": "/sets/foundation-biology-biocontest-bundle.png"
   }
 ]

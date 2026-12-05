@@ -16,6 +16,13 @@ describe('review image cards', () => {
     ])
   })
 
+  it('uses the set cover on a set card when it has one', () => {
+    const withCover = [testSet({ slug: 's-bundle', courseSlugs: ['c1'], coverImage: '/sets/s-bundle.png' })]
+    const { reviewCards } = createCatalog(testContent({ courses, sets: withCover, reviewImages: [row('s-bundle')] })).landing()
+
+    expect(reviewCards[0]?.cover).toBe('/sets/s-bundle.png')
+  })
+
   it('reports a slug that no longer exists and skips its card', () => {
     const catalog = createCatalog(testContent({ courses, reviewImages: [row('gone')] }))
 

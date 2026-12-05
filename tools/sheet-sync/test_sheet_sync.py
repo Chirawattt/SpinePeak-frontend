@@ -87,6 +87,13 @@ class SheetSyncTest(unittest.TestCase):
             s.build_review_images(rows, {"a"}, image)
             self.assertEqual(len(s.errors), 1, rows)
 
+    def test_set_cover_is_found_in_the_sets_folder(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(s, "PUBLIC", tmp):
+            os.makedirs(os.path.join(tmp, "sets"))
+            open(os.path.join(tmp, "sets", "a-bundle.png"), "wb").close()
+            self.assertEqual(s.find_cover("a-bundle", "sets"), "a-bundle.png")
+            self.assertIsNone(s.find_cover("b-bundle", "sets"))
+
     def test_drive_links(self):
         for url in (link("abc_DEF-123"), "https://drive.google.com/open?id=abc_DEF-123",
                     "https://drive.google.com/uc?export=view&id=abc_DEF-123"):

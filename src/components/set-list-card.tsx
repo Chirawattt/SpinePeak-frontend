@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 import type { SetSavings } from '@/catalog/set-card'
@@ -9,6 +10,8 @@ import { cardVariants } from '@/components/ui/card'
 
 export type SetCardProps = {
   href: string
+  /** ปกของ SET · ไม่มีใช้พัดปกคอร์ส */
+  image?: string
   stack: CoverTile[]
   moreInStack: number
   /** เช่น "3 คอร์ส" */
@@ -27,22 +30,29 @@ export type SetCardProps = {
 
 /**
  * การ์ด SET ใบเดียวที่ใช้ทุกหน้า (รายการคอร์ส, หน้าแรก, หน้าคอร์ส) · ขนาดและลำดับช่องเดียวกับการ์ดคอร์ส
- * (ปก 16:9 → หมวดหมู่ → ชื่อ → คำโปรย → ยอดรวม → ราคา + ป้าย → ปุ่ม) · ปกพื้นเข้มแบบพัดบอกว่าเป็น SET
+ * (ปก 16:9 → หมวดหมู่ → ชื่อ → คำโปรย → ยอดรวม → ราคา + ป้าย → ปุ่ม) · ปกของ SET (ไม่มีใช้พัดปกคอร์สพื้นเข้ม) บอกว่าเป็น SET
  * รายชื่อคอร์สกับราคาเดี่ยวอยู่ในหน้ารายละเอียด SET · ทั้งใบกดเข้าหน้ารายละเอียด SET
  */
-export function SetCard({ href, stack, moreInStack, courseCount, eyebrow, title, blurb, facts, price, savings, label }: SetCardProps) {
+export function SetCard({ href, image, stack, moreInStack, courseCount, eyebrow, title, blurb, facts, price, savings, label }: SetCardProps) {
   return (
     <Link href={href} className={cardVariants({ variant: 'tile', className: 'group group/card flex w-full flex-col' })}>
       <div className="relative isolate aspect-video overflow-hidden bg-ink">
-        <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(var(--color-dot-dark)_1.3px,transparent_1.4px)] bg-size-[22px_22px] opacity-70" />
-        <SetCoverFan stack={stack} more={moreInStack} />
-        <div className="absolute top-3 left-3 z-10 flex flex-wrap gap-1.5">
+        {image ? (
+          <Image src={image} alt="" fill sizes="(max-width: 640px) 100vw, 380px" className="object-cover" />
+        ) : (
+          <>
+            <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(var(--color-dot-dark)_1.3px,transparent_1.4px)] bg-size-[22px_22px] opacity-70" />
+            <SetCoverFan stack={stack} more={moreInStack} />
+          </>
+        )}
+        {/* ปก SET มีคำว่า SET กับจำนวนคอร์สอยู่แล้ว: ป้ายจำนวนเหลือไว้ให้ screen reader และป้ายของเจ้าของย้ายลงล่างไม่ให้บังตัวหนังสือ */}
+        <div className={`absolute z-10 flex flex-wrap gap-1.5 ${image ? 'right-3 bottom-3' : 'top-3 left-3'}`}>
           {label && (
             <Badge variant="ink" size="sm" className="leading-4 text-white ring-1 ring-brand/40">
               {label}
             </Badge>
           )}
-          <Badge className="font-bold">SET · {courseCount}</Badge>
+          <Badge className={image ? 'sr-only' : 'font-bold'}>SET · {courseCount}</Badge>
         </div>
       </div>
 
@@ -78,6 +88,7 @@ export function SetListCard({ card, label }: { card: SetListCardData; label?: st
   return (
     <SetCard
       href={card.href}
+      {...(card.cover.image && { image: card.cover.image })}
       stack={card.stack}
       moreInStack={card.moreInStack}
       courseCount={card.courseCount}

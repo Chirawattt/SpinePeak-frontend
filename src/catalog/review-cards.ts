@@ -9,7 +9,7 @@ export type ReviewImageCard = {
   href: string
   /** รูปบนการ์ด */
   image: string
-  /** ปกคอร์สสำหรับแบนเนอร์ท้าย Dialog (SET ใช้ปกคอร์สแรกที่มี) · ไม่มี = แบนเนอร์สีเข้ม */
+  /** ปกสำหรับแบนเนอร์ท้าย Dialog (SET ใช้ปกของ SET ไม่มีจึงใช้ปกคอร์สแรกที่มี) · ไม่มี = แบนเนอร์สีเข้ม */
   cover?: string
   images: string[]
 }
@@ -21,7 +21,7 @@ export function buildReviewCards(reviews: ReviewImage[], courses: Course[], sets
     const set = sets.find((s) => s.slug === slug)
     const item = course ?? set
     if (!item) return []
-    const cover = course ? course.coverImage : set?.courseSlugs.map((m) => courses.find((c) => c.slug === m)?.coverImage).find(Boolean)
+    const cover = course ? course.coverImage : set?.coverImage || set?.courseSlugs.map((m) => courses.find((c) => c.slug === m)?.coverImage).find(Boolean)
     const href = course ? `/courses/${slug}` : `/sets/${slug}`
     return [{ slug, kind: course ? 'course' : 'set', title: item.title, href, image, images, ...(cover && { cover }) }]
   })

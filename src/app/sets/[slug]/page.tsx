@@ -70,7 +70,7 @@ function Top({ detail }: { detail: SetDetail }) {
 }
 
 /**
- * การ์ดราคา SET ใบเดียวกับหน้าคอร์ส · ปกเป็นพัดปกคอร์สใน SET แบบการ์ด SET ในหน้ารายการ
+ * การ์ดราคา SET ใบเดียวกับหน้าคอร์ส · ปกของ SET หรือพัดปกคอร์สเมื่อยังไม่มีปก เหมือนการ์ด SET ในหน้ารายการ
  * ราคาเดี่ยวทีละคอร์สอยู่ในส่วน "คอร์สใน SET นี้" ใต้หัว ปุ่มรองพาไปที่นั่น
  */
 function SetPriceCard({ detail }: { detail: SetDetail }) {
@@ -83,12 +83,14 @@ function SetPriceCard({ detail }: { detail: SetDetail }) {
       lifetime={detail.lifetime}
       contactItem={detail.contactItem}
       {...(detail.savings && { savings: detail.savings })}
-      media={
-        <div className="group/card relative isolate mb-[18px] aspect-video overflow-hidden rounded-[14px] bg-ink">
-          <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(var(--color-dot-dark)_1.3px,transparent_1.4px)] bg-size-[22px_22px] opacity-70" />
-          <SetCoverFan stack={detail.stack} more={detail.moreInStack} />
-        </div>
-      }
+      {...(!detail.cover.image && {
+        media: (
+          <div className="group/card relative isolate mb-[18px] aspect-video overflow-hidden rounded-[14px] bg-ink">
+            <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(var(--color-dot-dark)_1.3px,transparent_1.4px)] bg-size-[22px_22px] opacity-70" />
+            <SetCoverFan stack={detail.stack} more={detail.moreInStack} />
+          </div>
+        ),
+      })}
       secondary={
         <a href="#courses" className={buttonVariants({ variant: 'outline' })}>
           ดูคอร์สใน SET

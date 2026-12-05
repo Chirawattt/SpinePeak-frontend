@@ -172,14 +172,13 @@ def split_content(detail):
     return chapters, points
 
 
-COVER_DIR = os.path.join(ROOT, "public", "courses")
 COVER_EXTS = (".png", ".jpg", ".jpeg", ".webp")
 
 
-def find_cover(slug):
-    """ชื่อไฟล์รูปปกใน public/courses/ ที่ตั้งชื่อตาม slug · ไม่มี = None"""
+def find_cover(slug, folder="courses"):
+    """ชื่อไฟล์รูปปกใน public/<folder>/ ที่ตั้งชื่อตาม slug · ไม่มี = None"""
     for ext in COVER_EXTS:
-        if os.path.isfile(os.path.join(COVER_DIR, slug + ext)):
+        if os.path.isfile(os.path.join(PUBLIC, folder, slug + ext)):
             return slug + ext
     return None
 
@@ -405,6 +404,10 @@ def build_sets(courses):
         s["kind"] = SET_KINDS.get(kind_th)
         s["price"] = price
         s["courseSlugs"] = slugs
+        # ปก SET สร้างด้วย tools/set-covers/make.mjs · ไม่มีไฟล์ = หน้าเว็บแสดงพัดปกคอร์ส
+        cover_file = find_cover(slug, "sets")
+        if cover_file:
+            s["coverImage"] = "/sets/" + cover_file
         sets.append(s)
     return sets
 

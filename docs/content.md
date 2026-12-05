@@ -32,6 +32,12 @@ content/cover-images-needed.txt   ชื่อไฟล์รูป 44 รูป
 `sheet_sync.py --check` ตรวจเฉย ๆ ไม่เขียนไฟล์ ใช้ตอน sync บนเครื่อง
 สามไฟล์ที่เขียนด้วยมือ (`site.json`, `reviews.json`, `clips.json`) สคริปต์ไม่แตะต้อง
 
+## ปก SET
+
+`node tools/set-covers/make.mjs` สร้างปกทุก SET ลง `public/sets/` จากปกคอร์สใน SET (ใช้ Chrome / Edge ในเครื่อง และต้องต่ออินเทอร์เน็ตโหลดฟอนต์)
+สั่งใหม่เมื่อคอร์สใน SET ประเภท SET หรือปกคอร์สเปลี่ยน แล้วรัน `sheet_sync.py` ให้ใส่ `coverImage` · SET ใหม่ต้องเพิ่มชื่อสั้นใน `tools/set-covers/titles.json` ก่อน
+กรอบตัดปกหนังสือตรวจด้วย `node tools/set-covers/make.mjs --crops crops.png`
+
 ## ด่านตรวจตอน build
 
 `npm run build` (รวมถึงบน Vercel ที่ไม่มี Python) รัน `npm run check:content` ก่อนเสมอ

@@ -37,6 +37,8 @@ export type SetOffer = SetCard & {
   added: string[]
   /** "และอีก N คอร์ส" · 0 = ไม่ต้องแสดง */
   moreAdded: number
+  /** ปกของ SET · ไม่มีค่าใช้พัดปกคอร์ส (stack) */
+  image?: string
   /** ปกบนหัวการ์ด: คอร์สที่ได้เพิ่มอยู่หน้า (ปกคอร์สนี้อยู่ในการ์ดราคาข้างบนแล้ว) · ใบแรกคือปกหน้า */
   stack: CoverTile[]
   moreInStack: number
@@ -134,6 +136,7 @@ function courseSets(course: Course, sets: CourseSet[], courses: Course[], site: 
       ...(extraPrice > 0 && others.length > 0 && { extra: { price: formatBaht(extraPrice), courses: others.length } }),
       added: others.slice(0, ADDED).map((c) => c.title),
       moreAdded: Math.max(0, others.length - ADDED),
+      ...(set.coverImage && { image: set.coverImage }),
       stack: fan.map((c) => {
         const image = nonEmpty(c.coverImage)
         return { title: c.title, ...(image && { image }) }

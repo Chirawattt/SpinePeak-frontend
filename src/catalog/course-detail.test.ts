@@ -250,6 +250,12 @@ describe('courseDetail()', () => {
       expect(sets?.offers[0]).toMatchObject({ price: '699.-', savings: { regularPrice: '799.-', amount: '100.-' } })
     })
 
+    it('carries the set cover image to the offer card', () => {
+      const [offer] = setsOf([setWith('pair-bundle', 699, { coverImage: '/sets/pair-bundle.png' })])?.offers ?? []
+
+      expect(offer?.image).toBe('/sets/pair-bundle.png')
+    })
+
     it('breaks a tie in size by the bigger saving', () => {
       const sets = setsOf([setWith('small-bundle', 699), setWith('best-bundle', 499)])
 
