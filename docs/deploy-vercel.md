@@ -1,5 +1,7 @@
 # ต่อ Vercel กับ repo
 
+> **เลิกใช้แล้ว** โปรเจกต์เปลี่ยนเป็น static บน Cloudflare: ดู `deploy-cloudflare.md`
+
 ทำครั้งเดียว เจ้าของต้องทำเองในหน้าเว็บ Vercel หลังจากนี้ทุก push จะได้ preview URL ใหม่ และ push เข้า `main` จะ deploy เป็นตัวจริง
 
 ## ก่อนเริ่ม

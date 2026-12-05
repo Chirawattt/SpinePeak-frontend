@@ -17,6 +17,9 @@
 /.next/
 /out/
 
+# รูปที่ tools/resize-images.mjs ย่อไว้
+/public/_img/
+
 # production
 /build
 

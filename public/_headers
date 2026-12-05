@@ -1,0 +1,8 @@
+/opengraph-image
+  Content-Type: image/png
+/courses/opengraph-image
+  Content-Type: image/png
+/courses/:slug/opengraph-image
+  Content-Type: image/png
+/sets/:slug/opengraph-image
+  Content-Type: image/png
