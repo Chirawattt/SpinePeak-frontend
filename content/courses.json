@@ -48,7 +48,8 @@
       "PR-07",
       "PR-08"
     ],
-    "coverImage": "/courses/primary-science-p4.png"
+    "coverImage": "/courses/primary-science-p4.png",
+    "previewVideoUrl": "https://youtu.be/F90STog0lhg?si=KSQeJ408tRYaHBKa"
   },
   {
     "slug": "primary-science-p5",
@@ -96,7 +97,8 @@
       "PR-07",
       "PR-08"
     ],
-    "coverImage": "/courses/primary-science-p5.png"
+    "coverImage": "/courses/primary-science-p5.png",
+    "previewVideoUrl": "https://youtu.be/fSDpSyeg7S0?si=SxS5wN906iWu_oza"
   },
   {
     "slug": "primary-science-p6",
@@ -147,7 +149,8 @@
       "PR-07",
       "PR-08"
     ],
-    "coverImage": "/courses/primary-science-p6.png"
+    "coverImage": "/courses/primary-science-p6.png",
+    "previewVideoUrl": "https://youtu.be/QxwaBumTvno?si=LJfPg5OavGSIxtxo"
   },
   {
     "slug": "primary-exercise-p4",
@@ -184,7 +187,8 @@
       "PR-09",
       "PR-10"
     ],
-    "coverImage": "/courses/primary-exercise-p4.png"
+    "coverImage": "/courses/primary-exercise-p4.png",
+    "previewVideoUrl": "https://youtu.be/PT9cQONCC8E?si=98-GBnETH2fE3UOS"
   },
   {
     "slug": "primary-exercise-p5",
@@ -221,7 +225,8 @@
       "PR-09",
       "PR-10"
     ],
-    "coverImage": "/courses/primary-exercise-p5.png"
+    "coverImage": "/courses/primary-exercise-p5.png",
+    "previewVideoUrl": "https://youtu.be/r8HTTr3WxQM?si=pg53utOYlA-MK-_8"
   },
   {
     "slug": "primary-exercise-p6",
@@ -258,7 +263,8 @@
       "PR-09",
       "PR-10"
     ],
-    "coverImage": "/courses/primary-exercise-p6.png"
+    "coverImage": "/courses/primary-exercise-p6.png",
+    "previewVideoUrl": "https://youtu.be/gOgwjpqD5qo?si=3zC88GUKnq--ER0T"
   },
   {
     "slug": "m1-entrance-science-special",
@@ -289,7 +295,8 @@
       "PR-08",
       "PR-10"
     ],
-    "coverImage": "/courses/m1-entrance-science-special.png"
+    "coverImage": "/courses/m1-entrance-science-special.png",
+    "previewVideoUrl": "https://youtu.be/aR_WmkQJgSU?si=JMpZQ5Wi33SgByZf"
   },
   {
     "slug": "m1-entrance-science-regular",
@@ -386,34 +393,6 @@
     "previewVideoUrl": "https://youtu.be/huZZR7HjnBg?si=16x6O-NgDKncG1z4"
   },
   {
-    "slug": "ijso-biology",
-    "title": "IJSO",
-    "tagline": "เฉลยข้อสอบชีวะ IJSO 60 ข้อ พร้อมสรุปเนื้อหาท้ายเล่ม",
-    "group": "mton",
-    "category": "IJSO",
-    "subject": "biology",
-    "instructorSlug": "kru-nam",
-    "price": 399,
-    "saleMode": "standalone_only",
-    "stats": {
-      "questionCount": 60,
-      "pdfPages": 27,
-      "videoHours": 5
-    },
-    "chapters": [],
-    "forWho": [
-      "นักเรียน ม.ต้น"
-    ],
-    "contentPoints": [
-      "IJSO (ชีวโอลิมปิก)",
-      "สรุปเนื้อหาท้ายข้อสอบ"
-    ],
-    "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
-    "setCodes": [],
-    "coverImage": "/courses/ijso-biology.png",
-    "previewVideoUrl": "https://youtu.be/txFlWWvG_jk?si=BjRfaYhSYK45NVZs"
-  },
-  {
     "slug": "onet-m3-science",
     "title": "O-NET ม.3",
     "tagline": "Mock Test O-NET วิทย์ ม.3 เฉลย 88 ข้อ พร้อมสรุปเนื้อหา",
@@ -468,7 +447,8 @@
     ],
     "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
     "setCodes": [],
-    "coverImage": "/courses/m4-entrance-math.png"
+    "coverImage": "/courses/m4-entrance-math.png",
+    "previewVideoUrl": "https://youtu.be/_9eGLwje060?si=ahHki8ABDP_NHHDw"
   },
   {
     "slug": "m4-entrance-smte-science",
@@ -765,6 +745,61 @@
     ],
     "coverImage": "/courses/foundation-science-m3-term-2.png",
     "previewVideoUrl": "https://youtu.be/OWwcNW9SVAM?si=5XUYlDe8_27cLR9q"
+  },
+  {
+    "slug": "ijso-biology",
+    "title": "IJSO",
+    "tagline": "เฉลยข้อสอบชีวะ IJSO 60 ข้อ พร้อมสรุปเนื้อหาท้ายเล่ม",
+    "group": "mplai",
+    "category": "IJSO",
+    "subject": "biology",
+    "instructorSlug": "kru-nam",
+    "price": 399,
+    "saleMode": "standalone_only",
+    "stats": {
+      "questionCount": 60,
+      "pdfPages": 27,
+      "videoHours": 5
+    },
+    "chapters": [],
+    "forWho": [
+      "นักเรียน ม.ต้น"
+    ],
+    "contentPoints": [
+      "IJSO (ชีวโอลิมปิก)",
+      "สรุปเนื้อหาท้ายข้อสอบ"
+    ],
+    "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
+    "setCodes": [],
+    "coverImage": "/courses/ijso-biology.png",
+    "previewVideoUrl": "https://youtu.be/txFlWWvG_jk?si=BjRfaYhSYK45NVZs"
+  },
+  {
+    "slug": "ijso-biology-2",
+    "title": "IJSO 2",
+    "tagline": "เฉลยข้อสอบชีวะ IJSO 50 ข้อ พร้อมสรุปเนื้อหาท้ายเล่ม",
+    "group": "mplai",
+    "category": "IJSO",
+    "subject": "biology",
+    "instructorSlug": "kru-nam",
+    "price": 399,
+    "saleMode": "standalone_only",
+    "stats": {
+      "questionCount": 50,
+      "pdfPages": 63,
+      "videoHours": 4
+    },
+    "chapters": [],
+    "forWho": [
+      "นักเรียน ม.ต้น"
+    ],
+    "contentPoints": [
+      "IJSO (ชีวโอลิมปิก)",
+      "สรุปเนื้อหาท้ายข้อสอบ"
+    ],
+    "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
+    "setCodes": [],
+    "coverImage": "/courses/ijso-biology-2.png"
   },
   {
     "slug": "assistant-teacher-biology",
@@ -1377,6 +1412,36 @@
     "coverImage": "/courses/a-level-biology-68.png"
   },
   {
+    "slug": "a-level-biology-69",
+    "title": "A-Level ชีวะ ปี 69",
+    "tagline": "เฉลย A-Level ชีวะ ปี 69 จำนวน 40 ข้อ แบบละเอียด",
+    "group": "mplai",
+    "category": "A-Level",
+    "subject": "biology",
+    "instructorSlug": "kru-nam",
+    "price": 399,
+    "saleMode": "standalone_and_set",
+    "stats": {
+      "questionCount": 40,
+      "pdfPages": 61,
+      "videoHours": 4
+    },
+    "chapters": [],
+    "forWho": [
+      "เน้นสอบเข้ามหาวิทยาลัย (แพทย์ เภสัช ทันตะ) สายวิทย์สุขภาพ"
+    ],
+    "contentPoints": [
+      "เฉลยข้อสอบแบบละเอียด"
+    ],
+    "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
+    "setCodes": [
+      "AL-01",
+      "AL-02"
+    ],
+    "coverImage": "/courses/a-level-biology-69.png",
+    "previewVideoUrl": "https://youtu.be/0F4K8h4d-eM?si=zQihXgfsKO7QFU7C"
+  },
+  {
     "slug": "a-level-applied-science",
     "title": "A-Level วิทย์ประยุกต์",
     "tagline": "Mock Test 80 ข้อ พร้อมเฉลย เข้ากลุ่มคณะสายวิทย์",
@@ -1585,6 +1650,7 @@
       "BC-01",
       "BC-02"
     ],
-    "coverImage": "/courses/biocontest-otter.png"
+    "coverImage": "/courses/biocontest-otter.png",
+    "previewVideoUrl": "https://youtu.be/SoHnv4YaUsc?si=8Khcankx-bWp3b2h"
   }
 ]

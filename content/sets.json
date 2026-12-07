@@ -360,18 +360,18 @@
   },
   {
     "code": "AL-01",
-    "slug": "a-level-biology-64-68-bundle",
-    "title": "ตะลุยโจทย์ A-Level ชีวะ 64-68",
-    "tagline": "ตะลุยโจทย์ A-Level ชีวะ ปี 64-68 รวม 230 ข้อ",
+    "slug": "a-level-biology-64-69-bundle",
+    "title": "ตะลุยโจทย์ A-Level ชีวะ 64-69",
+    "tagline": "ตะลุยโจทย์ A-Level ชีวะ ปี 64-69 รวม 270 ข้อ",
     "group": "mplai",
     "kind": "practice",
-    "price": 1259,
+    "price": 1490,
     "courseSlugs": [
       "a-level-biology-64-66",
       "a-level-biology-67",
-      "a-level-biology-68"
-    ],
-    "coverImage": "/sets/a-level-biology-64-68-bundle.png"
+      "a-level-biology-68",
+      "a-level-biology-69"
+    ]
   },
   {
     "code": "AL-02",
@@ -380,7 +380,7 @@
     "tagline": "ปูพื้นชีวะ 6 เทอม + ตะลุยโจทย์ A-Level",
     "group": "mplai",
     "kind": "foundation",
-    "price": 2490,
+    "price": 2790,
     "courseSlugs": [
       "foundation-biology-m4-term-1",
       "foundation-biology-m4-term-2",
@@ -390,7 +390,8 @@
       "foundation-biology-m6-term-2",
       "a-level-biology-64-66",
       "a-level-biology-67",
-      "a-level-biology-68"
+      "a-level-biology-68",
+      "a-level-biology-69"
     ],
     "coverImage": "/sets/foundation-biology-a-level-bundle.png"
   },
