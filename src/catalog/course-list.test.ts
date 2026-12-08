@@ -186,12 +186,12 @@ describe('goal cards', () => {
 
 // ตัวเลขของ content/ จริงวันนี้ · ถ้าชีตเพิ่มหรือลบคอร์ส ให้แก้ตัวเลขในเทสต์นี้ตาม (เทสต์นี้ไม่ได้รันก่อน build)
 describe('courseList() on the real content', () => {
-  it('counts 44 courses in all, 8 in ประถม, 12 in ม.ต้น and 24 in ม.ปลาย', () => {
+  it('counts 46 courses in all, 8 in ประถม, 11 in ม.ต้น and 27 in ม.ปลาย', () => {
     expect(realCatalog.courseList({}).tabs.map((t) => [t.label, t.count])).toEqual([
-      ['ทุกระดับชั้น', '44 คอร์ส'],
+      ['ทุกระดับชั้น', '46 คอร์ส'],
       ['ประถม', '8 คอร์ส'],
-      ['มัธยมต้น', '12 คอร์ส'],
-      ['มัธยมปลาย', '24 คอร์ส'],
+      ['มัธยมต้น', '11 คอร์ส'],
+      ['มัธยมปลาย', '27 คอร์ส'],
     ])
   })
 })

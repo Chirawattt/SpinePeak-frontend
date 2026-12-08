@@ -69,12 +69,6 @@ describe('setDetail()', () => {
     it('hides the saving when the set costs more than buying the courses separately', () => {
       expect(pairAt(300, 700)).not.toHaveProperty('savings')
     })
-
-    it('fans the course covers on the price card, last course in front', () => {
-      const detail = pairAt(1200, 2000)
-      expect(detail?.stack).toMatchObject([{ title: 'คอร์ส B' }, { title: 'คอร์ส A' }])
-      expect(detail?.moreInStack).toBe(0)
-    })
   })
 
   describe('courses', () => {

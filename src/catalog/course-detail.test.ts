@@ -250,10 +250,12 @@ describe('courseDetail()', () => {
       expect(sets?.offers[0]).toMatchObject({ price: '699.-', savings: { regularPrice: '799.-', amount: '100.-' } })
     })
 
-    it('carries the set cover image to the offer card', () => {
-      const [offer] = setsOf([setWith('pair-bundle', 699, { coverImage: '/sets/pair-bundle.png' })])?.offers ?? []
+    it('carries the set cover to the offer card, a palette box while the set has none', () => {
+      const [withImage] = setsOf([setWith('pair-bundle', 699, { coverImage: '/sets/pair-bundle.png' })])?.offers ?? []
+      const [without] = setsOf([setWith('pair-bundle', 699)])?.offers ?? []
 
-      expect(offer?.image).toBe('/sets/pair-bundle.png')
+      expect(withImage?.cover).toEqual({ tone: 'sky', image: '/sets/pair-bundle.png' })
+      expect(without?.cover).toEqual({ tone: 'sky' })
     })
 
     it('breaks a tie in size by the bigger saving', () => {
@@ -286,18 +288,6 @@ describe('courseDetail()', () => {
 
       expect(offer?.added).toEqual(['คอร์สอื่น', 'c3', 'c4'])
       expect(offer?.moreAdded).toBe(1)
-    })
-
-    it('fans the added courses in front and puts this course behind them when there is room', () => {
-      const [pair] = setsOf([setWith('pair-bundle', 699)])?.offers ?? []
-      expect(pair?.stack.map((t) => t.title)).toEqual([other.title, course.title])
-      expect(pair?.moreInStack).toBe(0)
-
-      const extra = ['c3', 'c4', 'c5'].map((slug) => testCourse({ slug, title: slug, price: 500 }))
-      const big = setWith('big-bundle', 1999, { courseSlugs: ['primary-exercise-p4', 'other-course', 'c3', 'c4', 'c5'] })
-      const [offer] = setsOf([big], course, extra)?.offers ?? []
-      expect(offer?.stack.map((t) => t.title)).toEqual([other.title, 'c3', 'c4'])
-      expect(offer?.moreInStack).toBe(2)
     })
 
     it('sums up each set in one line: how many courses and the totals it has', () => {

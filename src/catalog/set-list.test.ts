@@ -82,13 +82,11 @@ describe('set card', () => {
     expect(card('nat-01-bundle')?.savings).toEqual({ regularPrice: '2,000.-', amount: '500.-', percent: '25%' })
   })
 
-  it('stacks the last 3 courses, last one in front, and counts the rest as +N', () => {
+  it('lists the first 4 courses with their prices and counts the rest', () => {
     const five = ['a', 'b', 'c', 'd', 'e'].map((s) => testCourse({ slug: s, title: `คอร์ส ${s}`, price: 500 }))
     const big = createCatalog(testContent({ courses: five, sets: [testSet({ slug: 'big-bundle', price: 2000, courseSlugs: ['a', 'b', 'c', 'd', 'e'] })] }))
 
     expect(card('big-bundle', big)).toMatchObject({
-      stack: [{ title: 'คอร์ส e' }, { title: 'คอร์ส d' }, { title: 'คอร์ส c' }],
-      moreInStack: 2,
       listed: [
         { title: 'คอร์ส a', price: '500.-' },
         { title: 'คอร์ส b', price: '500.-' },
@@ -99,8 +97,8 @@ describe('set card', () => {
     })
   })
 
-  it('needs no +N for a small set', () => {
-    expect(card('pr-01-bundle')).toMatchObject({ moreInStack: 0, moreListed: 0 })
+  it('needs no "และอีก N คอร์ส" for a small set', () => {
+    expect(card('pr-01-bundle')).toMatchObject({ moreListed: 0 })
   })
 })
 

@@ -329,9 +329,9 @@
     "previewVideoUrl": "https://youtu.be/7xZnNEM2fZc?si=DpESRhJjtlOFmqwO"
   },
   {
-    "slug": "triam-udom-m4-biology",
-    "title": "ติวติดเตรียม",
-    "tagline": "สรุปชีวะ + ข้อสอบ สำหรับสอบเข้า ม.4 เตรียมอุดมฯ",
+    "slug": "biology-junior",
+    "title": "ชีววิทยา ม.ต้น",
+    "tagline": "สรุปชีวะ + ข้อสอบ สำหรับสอบเข้า ม.4",
     "group": "mton",
     "category": "สอบเข้า ม.4",
     "subject": "biology",
@@ -339,6 +339,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
+      "questionCount": 128,
       "pdfPages": 80,
       "videoHours": 10
     },
@@ -347,15 +348,14 @@
       "นักเรียน ม.ต้น"
     ],
     "contentPoints": [
-      "สอบเข้า ม.4 ติวติดเตรียมฯ",
-      "สรุปเนื้อหา + ข้อสอบ"
+      "สรุปเนื้อหาและตะลุยโจทย์ พร้อมสอบเข้าม.4"
     ],
     "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
     "setCodes": [
       "JH-03",
       "JH-06"
     ],
-    "coverImage": "/courses/triam-udom-m4-biology.png",
+    "coverImage": "/courses/biology-junior.png",
     "previewVideoUrl": "https://youtu.be/pgzUOWBlpeg?si=3o9Hd2Aa1EVsv87Y"
   },
   {
@@ -436,7 +436,8 @@
     "saleMode": "standalone_only",
     "stats": {
       "questionCount": 50,
-      "pdfPages": 50
+      "pdfPages": 50,
+      "videoHours": 2
     },
     "chapters": [],
     "forWho": [
@@ -493,10 +494,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 30,
-        "max": 70
-      },
+      "pdfPages": 46,
       "videoHours": 10
     },
     "chapters": [
@@ -537,10 +535,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 30,
-        "max": 70
-      },
+      "pdfPages": 36,
       "videoHours": 10
     },
     "chapters": [
@@ -578,10 +573,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 30,
-        "max": 70
-      },
+      "pdfPages": 57,
       "videoHours": 10
     },
     "chapters": [
@@ -622,10 +614,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 30,
-        "max": 70
-      },
+      "pdfPages": 74,
       "videoHours": 10
     },
     "chapters": [
@@ -669,10 +658,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 30,
-        "max": 70
-      },
+      "pdfPages": 58,
       "videoHours": 10
     },
     "chapters": [
@@ -713,10 +699,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 30,
-        "max": 70
-      },
+      "pdfPages": 70,
       "videoHours": 10
     },
     "chapters": [
@@ -843,7 +826,8 @@
     "saleMode": "standalone_and_set",
     "stats": {
       "questionCount": 40,
-      "pdfPages": 50
+      "pdfPages": 50,
+      "videoHours": 3
     },
     "chapters": [],
     "forWho": [
@@ -872,7 +856,8 @@
     "saleMode": "standalone_and_set",
     "stats": {
       "questionCount": 40,
-      "pdfPages": 42
+      "pdfPages": 42,
+      "videoHours": 2
     },
     "chapters": [],
     "forWho": [
@@ -901,7 +886,8 @@
     "saleMode": "standalone_and_set",
     "stats": {
       "questionCount": 40,
-      "pdfPages": 43
+      "pdfPages": 43,
+      "videoHours": 3
     },
     "chapters": [],
     "forWho": [
@@ -928,10 +914,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 55,
-        "max": 90
-      },
+      "pdfPages": 58,
       "videoHours": 10
     },
     "chapters": [
@@ -972,10 +955,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 55,
-        "max": 90
-      },
+      "pdfPages": 61,
       "videoHours": 10
     },
     "chapters": [
@@ -1019,10 +999,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 55,
-        "max": 90
-      },
+      "pdfPages": 69,
       "videoHours": 10
     },
     "chapters": [
@@ -1066,10 +1043,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 55,
-        "max": 90
-      },
+      "pdfPages": 66,
       "videoHours": 10
     },
     "chapters": [
@@ -1116,10 +1090,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 55,
-        "max": 90
-      },
+      "pdfPages": 77,
       "videoHours": 10
     },
     "chapters": [
@@ -1166,10 +1137,7 @@
     "price": 599,
     "saleMode": "standalone_and_set",
     "stats": {
-      "pdfPages": {
-        "min": 55,
-        "max": 90
-      },
+      "pdfPages": 65,
       "videoHours": 10
     },
     "chapters": [
@@ -1481,6 +1449,7 @@
     "saleMode": "standalone_and_set",
     "stats": {
       "questionCount": 50,
+      "pdfPages": 38,
       "videoHours": 5
     },
     "chapters": [],
@@ -1511,7 +1480,9 @@
     "price": 399,
     "saleMode": "standalone_and_set",
     "stats": {
-      "questionCount": 50
+      "questionCount": 50,
+      "pdfPages": 39,
+      "videoHours": 3
     },
     "chapters": [],
     "forWho": [
@@ -1541,7 +1512,9 @@
     "price": 399,
     "saleMode": "standalone_and_set",
     "stats": {
-      "questionCount": 50
+      "questionCount": 50,
+      "pdfPages": 41,
+      "videoHours": 3
     },
     "chapters": [],
     "forWho": [
@@ -1572,6 +1545,7 @@
     "saleMode": "standalone_and_set",
     "stats": {
       "questionCount": 50,
+      "pdfPages": 58,
       "videoHours": 3
     },
     "chapters": [],

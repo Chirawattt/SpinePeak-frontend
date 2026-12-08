@@ -1,4 +1,5 @@
-// สร้างปก SET 1280x720 ลง public/sets/ จากปกคอร์สใน SET · รันเองเมื่อ SET เปลี่ยน: node tools/set-covers/make.mjs
+// สร้างปก SET 1280x720 ลง public/sets/ จากปกคอร์สใน SET · รันเองเมื่อมี SET ใหม่: node tools/set-covers/make.mjs
+// สร้างเฉพาะ SET ที่ยังไม่มีไฟล์ปก ไม่เขียนทับปกที่มีอยู่ (เจ้าของออกแบบเองได้) · อยากสร้างใหม่ให้ลบไฟล์ปกนั้นก่อน
 // --crops <ไฟล์.png> = แผ่นรวมปกหนังสือที่ตัดจากทุกคอร์ส ไว้ตรวจกรอบตัด
 import { execFileSync } from 'node:child_process'
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -108,7 +109,9 @@ function shoot(html, target, work, width = 1280, height = 720) {
 }
 
 // ตรวจข้อมูลครบก่อนสร้างรูปแรก
-const jobs = sets.map((set) => {
+const target = (set) => join(ROOT, 'public', 'sets', `${set.slug}.png`)
+const crops = process.argv.includes('--crops')
+const jobs = sets.filter((set) => crops || !existsSync(target(set))).map((set) => {
   if (!titles[set.code]) throw new Error(`${set.code}: ยังไม่มีชื่อสั้นใน tools/set-covers/titles.json`)
   const members = set.courseSlugs.map((slug) => {
     const c = courses.get(slug)
@@ -119,7 +122,7 @@ const jobs = sets.map((set) => {
   return { set, members }
 })
 // ต่อฟอนต์ไม่ได้ต้องหยุด ไม่งั้นได้ปกฟอนต์สำรองแบบเงียบ ๆ
-if (!(await fetch(FONT)).ok) throw new Error('โหลดฟอนต์ Mitr จาก Google Fonts ไม่ได้')
+if (jobs.length > 0 && !(await fetch(FONT)).ok) throw new Error('โหลดฟอนต์ Mitr จาก Google Fonts ไม่ได้')
 
 const work = mkdtempSync(join(tmpdir(), 'set-covers-'))
 try {
@@ -131,8 +134,8 @@ try {
     shoot(page(cells.join(''), 1600, height), resolve(process.argv[flag + 1]), work, 1600, height)
   } else {
     mkdirSync(join(ROOT, 'public', 'sets'), { recursive: true })
-    for (const { set, members } of jobs) shoot(cover(set, members), join(ROOT, 'public', 'sets', `${set.slug}.png`), work)
-    console.log(`สร้างปก SET ${jobs.length} ใบ ใน public/sets/`)
+    for (const { set, members } of jobs) shoot(cover(set, members), target(set), work)
+    console.log(`สร้างปก SET ${jobs.length} ใบ ใน public/sets/ · ข้าม ${sets.length - jobs.length} ใบที่มีปกอยู่แล้ว`)
   }
 } finally {
   rmSync(work, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 })

@@ -1,19 +1,17 @@
-import Image from 'next/image'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 import type { SetSavings } from '@/catalog/set-card'
-import type { CoverTile, SetListCard as SetListCardData } from '@/catalog/set-list'
-import { SetCoverFan } from '@/components/set-cover-stack'
+import type { Cover } from '@/catalog'
+import type { SetListCard as SetListCardData } from '@/catalog/set-list'
+import { CoverBox } from '@/components/cover-box'
 import { Badge } from '@/components/ui/badge'
 import { CardMore } from '@/components/card-more'
 import { cardVariants } from '@/components/ui/card'
 
 export type SetCardProps = {
   href: string
-  /** ปกของ SET · ไม่มีใช้พัดปกคอร์ส */
-  image?: string
-  stack: CoverTile[]
-  moreInStack: number
+  /** ปกของ SET · ไม่มีรูปใช้กล่องสีตามกลุ่ม */
+  cover: Cover
   /** เช่น "3 คอร์ส" */
   courseCount: string
   eyebrow: string
@@ -30,30 +28,21 @@ export type SetCardProps = {
 
 /**
  * การ์ด SET ใบเดียวที่ใช้ทุกหน้า (รายการคอร์ส, หน้าแรก, หน้าคอร์ส) · ขนาดและลำดับช่องเดียวกับการ์ดคอร์ส
- * (ปก 16:9 → หมวดหมู่ → ชื่อ → คำโปรย → ยอดรวม → ราคา + ป้าย → ปุ่ม) · ปกของ SET (ไม่มีใช้พัดปกคอร์สพื้นเข้ม) บอกว่าเป็น SET
+ * (ปก 16:9 → หมวดหมู่ → ชื่อ → คำโปรย → ยอดรวม → ราคา + ป้าย → ปุ่ม) · ปกของ SET (ไม่มีรูปใช้กล่องสีที่มีป้าย SET กับชื่อ)
  * รายชื่อคอร์สกับราคาเดี่ยวอยู่ในหน้ารายละเอียด SET · ทั้งใบกดเข้าหน้ารายละเอียด SET
  */
-export function SetCard({ href, image, stack, moreInStack, courseCount, eyebrow, title, blurb, facts, price, savings, label }: SetCardProps) {
+export function SetCard({ href, cover, courseCount, eyebrow, title, blurb, facts, price, savings, label }: SetCardProps) {
   return (
     <Link href={href} className={cardVariants({ variant: 'tile', className: 'group group/card flex w-full flex-col' })}>
-      <div className="relative isolate aspect-video overflow-hidden bg-ink">
-        {image ? (
-          <Image src={image} alt="" fill sizes="(max-width: 640px) 100vw, 380px" className="object-cover" />
-        ) : (
-          <>
-            <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(var(--color-dot-dark)_1.3px,transparent_1.4px)] bg-size-[22px_22px] opacity-70" />
-            <SetCoverFan stack={stack} more={moreInStack} />
-          </>
+      <div className="relative">
+        <CoverBox cover={cover} label={`SET · ${courseCount}`} title={title} className="rounded-none!" />
+        {/* ปกรูปมีชื่อกับจำนวนคอร์สในรูปแล้ว ป้ายเจ้าของจึงอยู่มุมขวาล่างไม่ให้บังตัวหนังสือ · กล่องสีมีชื่ออยู่ล่าง ป้ายจึงอยู่มุมซ้ายบน */}
+        {label && (
+          <Badge variant="ink" size="sm" className={`absolute z-10 leading-4 text-white ring-1 ring-brand/40 ${cover.image ? 'right-3 bottom-3' : 'top-3 left-3'}`}>
+            {label}
+          </Badge>
         )}
-        {/* ปก SET มีคำว่า SET กับจำนวนคอร์สอยู่แล้ว: ป้ายจำนวนเหลือไว้ให้ screen reader และป้ายของเจ้าของย้ายลงล่างไม่ให้บังตัวหนังสือ */}
-        <div className={`absolute z-10 flex flex-wrap gap-1.5 ${image ? 'right-3 bottom-3' : 'top-3 left-3'}`}>
-          {label && (
-            <Badge variant="ink" size="sm" className="leading-4 text-white ring-1 ring-brand/40">
-              {label}
-            </Badge>
-          )}
-          <Badge className={image ? 'sr-only' : 'font-bold'}>SET · {courseCount}</Badge>
-        </div>
+        {cover.image && <span className="sr-only">SET · {courseCount}</span>}
       </div>
 
       <div className="flex flex-1 flex-col gap-[9px] px-5 pt-[18px] pb-5">
@@ -88,9 +77,7 @@ export function SetListCard({ card, label }: { card: SetListCardData; label?: st
   return (
     <SetCard
       href={card.href}
-      {...(card.cover.image && { image: card.cover.image })}
-      stack={card.stack}
-      moreInStack={card.moreInStack}
+      cover={card.cover}
       courseCount={card.courseCount}
       eyebrow={card.eyebrow}
       title={card.title}

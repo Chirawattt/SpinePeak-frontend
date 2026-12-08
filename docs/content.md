@@ -34,8 +34,9 @@ content/cover-images-needed.txt   ชื่อไฟล์รูป 44 รูป
 
 ## ปก SET
 
-`node tools/set-covers/make.mjs` สร้างปกทุก SET ลง `public/sets/` จากปกคอร์สใน SET (ใช้ Chrome / Edge ในเครื่อง และต้องต่ออินเทอร์เน็ตโหลดฟอนต์)
-สั่งใหม่เมื่อคอร์สใน SET ประเภท SET หรือปกคอร์สเปลี่ยน แล้วรัน `sheet_sync.py` ให้ใส่ `coverImage` · SET ใหม่ต้องเพิ่มชื่อสั้นใน `tools/set-covers/titles.json` ก่อน
+`node tools/set-covers/make.mjs` สร้างปก SET ที่ยังไม่มีไฟล์ใน `public/sets/` จากปกคอร์สใน SET (ใช้ Chrome / Edge ในเครื่อง และต้องต่ออินเทอร์เน็ตโหลดฟอนต์)
+ไม่เขียนทับปกที่มีอยู่ เปลี่ยนปกเองได้โดยวางไฟล์ `<slug>.png` แทน · อยากให้สร้างปกใหม่ (เช่นคอร์สใน SET เปลี่ยน) ให้ลบไฟล์ปกนั้นก่อน แล้วรัน `sheet_sync.py` ให้ใส่ `coverImage`
+SET จะใช้ปกเมื่อคอลัมน์ "รูปอ้างอิง" ในแท็บ SET มีชื่อไฟล์ (เช่น `<slug>.png`) · ว่าง = แสดงกล่องสีแทนปก · SET ใหม่ต้องเพิ่มชื่อสั้นใน `tools/set-covers/titles.json` ก่อน
 กรอบตัดปกหนังสือตรวจด้วย `node tools/set-covers/make.mjs --crops crops.png`
 
 ## ด่านตรวจตอน build

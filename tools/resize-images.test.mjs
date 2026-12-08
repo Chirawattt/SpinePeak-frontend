@@ -1,4 +1,4 @@
-import { mkdtemp, mkdir, rm } from 'node:fs/promises'
+import { mkdtemp, mkdir, rm, utimes } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import sharp from 'sharp'
@@ -18,6 +18,22 @@ test('ทุก URL ที่ loader สร้าง มีไฟล์ที่
     expect(await meta(256)).toMatchObject({ format: 'webp', width: 256 })
     expect(await meta(1920)).toMatchObject({ width: 800 })
     expect(await resizeImages(dir)).toBe(0) // รันซ้ำไม่ย่อใหม่ และไม่ย่อไฟล์ใน _img ซ้อนอีกชั้น
+  } finally {
+    await rm(dir, { recursive: true, force: true })
+  }
+})
+
+test('ย่อใหม่เมื่อเปลี่ยนรูป แม้ไฟล์ใหม่จะมีเวลาแก้ไขเก่ากว่ารูปที่ย่อไว้ (เช่น ก๊อปมาจากที่อื่น)', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'img-'))
+  try {
+    const source = join(dir, 'a.png')
+    await sharp({ create: { width: 300, height: 300, channels: 3, background: '#c00' } }).png().toFile(source)
+    await resizeImages(dir)
+    await sharp({ create: { width: 300, height: 300, channels: 3, background: '#00c' } }).png().toFile(source)
+    await utimes(source, new Date('2020-01-01'), new Date('2020-01-01'))
+    expect(await resizeImages(dir)).toBeGreaterThan(0)
+    const { dominant } = await sharp(join(dir, imageLoader({ src: '/a.png', width: 256 }))).stats()
+    expect(dominant.b).toBeGreaterThan(dominant.r)
   } finally {
     await rm(dir, { recursive: true, force: true })
   }

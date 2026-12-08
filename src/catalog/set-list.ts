@@ -4,7 +4,7 @@
 import { deriveSet, formatPages, type Course, type CourseSet, type Group, type SetKind, type Site } from '@content/types'
 import type { Paging } from './course-list'
 import { parseFilters, type CourseFilters } from './course-filters'
-import { cover, formatBaht, groupLabel, nonEmpty, statsLine, type Cover } from './format'
+import { cover, formatBaht, groupLabel, statsLine, type Cover } from './format'
 import { setSavings, type SetSavings } from './set-card'
 
 /** หน้ารายการ SET กรองได้ทั้งกลุ่ม หมวดหมู่ และคำค้นหา เหมือนหน้ารายการคอร์ส */
@@ -13,9 +13,6 @@ export type SetFilters = CourseFilters
 export function parseSetFilters(params: { get(name: string): string | null }): SetFilters {
   return parseFilters(params)
 }
-
-/** ปกคอร์สหนึ่งใบในกองปกบนหัวการ์ด · ไม่มีรูปก็ใช้ชื่อคอร์สแทน */
-export type CoverTile = { title: string; image?: string }
 
 /** การ์ด SET หนึ่งใบ · ใช้ทั้งหน้ารายการ SET และของแนะนำบนหน้าแรก */
 export type SetListCard = {
@@ -36,10 +33,6 @@ export type SetListCard = {
   /** ยอดรวมแยกช่องสำหรับการ์ดหน้ารายการ เช่น ["VDO 20 ชม.", "PDF 166 หน้า", "โจทย์ 220 ข้อ"] */
   stats: string[]
   cover: Cover
-  /** 3 คอร์สท้ายสุด เรียงจากท้ายมาหน้า ซ้อนเป็นกองบนหัวการ์ด */
-  stack: CoverTile[]
-  /** จำนวนคอร์สที่ไม่อยู่ในกองปก ("+N") · 0 = ไม่ต้องแสดง */
-  moreInStack: number
   /** 4 คอร์สแรกพร้อมราคาเดี่ยว */
   listed: { title: string; price: string }[]
   /** "และอีก N คอร์ส" · 0 = ไม่ต้องแสดง */
@@ -49,26 +42,11 @@ export type SetListCard = {
   savings?: SetSavings
 }
 
-const STACK = 3
 const LISTED = 4
 
 /** หมวดหมู่ของ SET = หมวดหมู่ของทุกคอร์สใน SET รวมกัน ตามลำดับคอร์ส ไม่ซ้ำ (ดู CONTEXT.md) */
 export function setCategories(members: Course[]): string[] {
   return [...new Set(members.map((c) => c.category))]
-}
-
-/** ปกพัดบนหัวการ์ด / การ์ดราคา SET: 3 คอร์สท้ายสุด เรียงจากท้ายมาหน้า + จำนวนคอร์สที่เหลือ ("+N") */
-export function coverStack(members: Course[]): { stack: CoverTile[]; moreInStack: number } {
-  return {
-    stack: members
-      .slice(-STACK)
-      .reverse()
-      .map((c) => {
-        const image = nonEmpty(c.coverImage)
-        return { title: c.title, ...(image && { image }) }
-      }),
-    moreInStack: Math.max(0, members.length - STACK),
-  }
 }
 
 function membersOf(set: CourseSet, courses: Course[]): Course[] {
@@ -98,7 +76,6 @@ export function buildSetListCard(set: CourseSet, courses: Course[], site: Site):
     ...(facts && { facts }),
     stats: [videoHours && `VDO ${videoHours} ชม.`, pages && `PDF ${pages}`, questionCount && `โจทย์ ${questionCount} ข้อ`].filter((s): s is string => Boolean(s)),
     cover: cover(set.group, set.coverImage),
-    ...coverStack(members),
     listed: members.slice(0, LISTED).map((c) => ({ title: c.title, price: formatBaht(c.price) })),
     moreListed: Math.max(0, members.length - LISTED),
     price: formatBaht(set.price),

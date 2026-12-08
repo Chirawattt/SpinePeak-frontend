@@ -339,6 +339,18 @@ def resolve_members(row, where, courses, by_name):
     return slugs, names
 
 
+def set_cover(row, slug):
+    """ปก SET ใช้เมื่อคอลัมน์ "รูปอ้างอิง" มีชื่อไฟล์ และมีไฟล์ public/sets/<slug>.png (สร้างด้วย tools/set-covers/make.mjs)
+    ว่าง = ยังไม่ใช้ปก หน้าเว็บแสดงกล่องสีแทน แม้จะมีไฟล์อยู่"""
+    if not row.get("รูปอ้างอิง", ""):
+        return None
+    cover_file = find_cover(slug, "sets")
+    if not cover_file:
+        warn("SET %s: มีชื่อรูปในคอลัมน์รูปอ้างอิง แต่ยังไม่มีไฟล์ public/sets/%s.png (สั่ง node tools/set-covers/make.mjs)" % (row.get("รหัส", slug), slug))
+        return None
+    return "/sets/" + cover_file
+
+
 def build_sets(courses):
     rows = read_csv(GID_SETS, "sets.csv")
     by_name = {c["title"]: c for c in courses}
@@ -404,10 +416,9 @@ def build_sets(courses):
         s["kind"] = SET_KINDS.get(kind_th)
         s["price"] = price
         s["courseSlugs"] = slugs
-        # ปก SET สร้างด้วย tools/set-covers/make.mjs · ไม่มีไฟล์ = หน้าเว็บแสดงพัดปกคอร์ส
-        cover_file = find_cover(slug, "sets")
-        if cover_file:
-            s["coverImage"] = "/sets/" + cover_file
+        cover = set_cover(row, slug)
+        if cover:
+            s["coverImage"] = cover
         sets.append(s)
     return sets
 

@@ -194,14 +194,13 @@
       "foundation-science-m3-term-2",
       "m4-entrance-smte-science",
       "nat-junior-science"
-    ],
-    "coverImage": "/sets/foundation-science-smte-nat-bundle.png"
+    ]
   },
   {
     "code": "JH-03",
     "slug": "m4-entrance-special-bundle",
-    "title": "สอบเข้า ม.4 ห้องพิเศษ: ปรับพื้นฐาน ม.ต้น + สวช. ม.ต้น + ติวติดเตรียม",
-    "tagline": "เตรียมสอบเข้า ม.4 ห้องพิเศษ ปูพื้น + สวช. + ติวติดเตรียม",
+    "title": "สอบเข้า ม.4 ห้องพิเศษ: ปรับพื้นฐาน ม.ต้น + สวช. ม.ต้น + ชีวะ ม.ต้น",
+    "tagline": "เตรียมสอบเข้า ม.4 ห้องพิเศษ ปูพื้น + สวช. + ชีววิทยา ม.ต้น",
     "group": "mton",
     "kind": "foundation",
     "price": 2490,
@@ -213,9 +212,8 @@
       "foundation-science-m3-term-1",
       "foundation-science-m3-term-2",
       "nat-junior-science",
-      "triam-udom-m4-biology"
-    ],
-    "coverImage": "/sets/m4-entrance-special-bundle.png"
+      "biology-junior"
+    ]
   },
   {
     "code": "JH-04",
@@ -249,14 +247,13 @@
       "m4-entrance-smte-science",
       "nat-junior-science",
       "onet-m3-science"
-    ],
-    "coverImage": "/sets/smte-nat-onet-bundle.png"
+    ]
   },
   {
     "code": "JH-06",
-    "slug": "smte-nat-onet-triam-udom-bundle",
-    "title": "ตะลุยโจทย์ สอบเข้า ม.4 (SMTE) + สวช. ม.ต้น + O-NET ม.3 + ติวติดเตรียม",
-    "tagline": "ตะลุยโจทย์ SMTE + สวช. + O-NET + ติวติดเตรียม",
+    "slug": "smte-nat-onet-biojunior-bundle",
+    "title": "ตะลุยโจทย์ สอบเข้า ม.4 (SMTE) + สวช. ม.ต้น + O-NET ม.3 + ชีวะ ม.ต้น",
+    "tagline": "ตะลุยโจทย์ SMTE + สวช. + O-NET + ชีวะวิทยา ม.ต้น",
     "group": "mton",
     "kind": "practice",
     "price": 1490,
@@ -264,9 +261,9 @@
       "m4-entrance-smte-science",
       "nat-junior-science",
       "onet-m3-science",
-      "triam-udom-m4-biology"
+      "biology-junior"
     ],
-    "coverImage": "/sets/smte-nat-onet-triam-udom-bundle.png"
+    "coverImage": "/sets/smte-nat-onet-biojunior-bundle.png"
   },
   {
     "code": "HS-01",
@@ -323,8 +320,8 @@
   {
     "code": "POSN-01",
     "slug": "posn-biology-61-68-bundle",
-    "title": "ตะลุยโจทย์ สอวน. 61-68",
-    "tagline": "ตะลุยโจทย์ สอวน. ชีวะ 4 ปี รวม 500 ข้อ",
+    "title": "ตะลุยโจทย์ สอวน. 61,64,66-68",
+    "tagline": "ตะลุยโจทย์ สอวน. ชีวะ 5 ปี รวม 500 ข้อ",
     "group": "mplai",
     "kind": "practice",
     "price": 1999,
@@ -339,8 +336,8 @@
   {
     "code": "POSN-02",
     "slug": "foundation-biology-posn-bundle",
-    "title": "ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ตะลุยโจทย์ สอวน. 61-68",
-    "tagline": "ปูพื้นชีวะ 6 เทอม + ตะลุยโจทย์ สอวน. 4 ปี",
+    "title": "ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ตะลุยโจทย์ สอวน. 61,64,66-68",
+    "tagline": "ปูพื้นชีวะ 6 เทอม + ตะลุยโจทย์ สอวน. 5 ปี",
     "group": "mplai",
     "kind": "foundation",
     "price": 2990,
@@ -371,7 +368,8 @@
       "a-level-biology-67",
       "a-level-biology-68",
       "a-level-biology-69"
-    ]
+    ],
+    "coverImage": "/sets/a-level-biology-64-69-bundle.png"
   },
   {
     "code": "AL-02",

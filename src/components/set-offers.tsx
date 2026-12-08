@@ -34,9 +34,7 @@ function OfferCard({ set }: { set: SetOffer }) {
   return (
     <SetCard
       href={set.href}
-      {...(set.image && { image: set.image })}
-      stack={set.stack}
-      moreInStack={set.moreInStack}
+      cover={set.cover}
       courseCount={set.courseCount}
       eyebrow={set.label}
       title={set.title}
