@@ -9,9 +9,10 @@ import type { OgCard } from '@/catalog'
 export const OG_SIZE = { width: 1200, height: 630 }
 export const OG_CONTENT_TYPE = 'image/png'
 
-const BRAND = '#85E5FF'
+// สีแบรนด์ของ OG ต้องตรงกับธีมใน globals.css (satori ใช้ CSS variable ไม่ได้) · เลือกด้วย NEXT_PUBLIC_THEME เหมือนกัน
+const THEMES = { yellow: ['#FFD55E', '#FFF6D6'], orange: ['#FE6C1F', '#FFF0E6'], 'orange-2': ['#FF9E3D', '#FFF2E3'], sunny: ['#FDD85D', '#FFF7D9'], blue: ['#85E5FF', '#E6F9FF'] } as const
+const [BRAND, WASH] = THEMES[process.env.NEXT_PUBLIC_THEME as keyof typeof THEMES] ?? THEMES.yellow
 const INK = '#0B2B33'
-const WASH = '#E6F9FF'
 const STRIKE = '#4A6C75'
 
 // อ่านครั้งเดียวต่อ process ไม่ใช่ทุกรูป (71 รูปตอน build)

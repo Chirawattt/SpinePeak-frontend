@@ -17,23 +17,23 @@
 
 @theme {
   /* สีหลัก 5 ตัว */
-  --color-brand: #85e5ff;
+  --color-brand: #ffd55e;
   --color-ink: #0b2b33;
-  --color-line: #e3eef1;
+  --color-line: #ece6d6;
   --color-ink-soft: #4a6c75;
   --color-muted: #56767e;
 
   /* สีอ่อนที่ design ใช้กับเส้นแบ่ง ป้าย และลายตกแต่ง */
-  --color-divider: #e8f1f4;
-  --color-divider-soft: #edf5f7;
-  --color-brand-wash: #e6f9ff;
-  --color-brand-soft: #b6eeff;
-  --color-footer: #fbfeff;
+  --color-divider: #f0ebdd;
+  --color-divider-soft: #f5f1e6;
+  --color-brand-wash: #fff6d6;
+  --color-brand-soft: #ffe9a3;
+  --color-footer: #fffdf7;
   --color-link-hover: #12707f;
-  --color-card-line: #dceef3;
-  --color-outline: #d6e8ed;
-  --color-tint: #f6fdff;
-  --color-row: #fafdfe;
+  --color-card-line: #ebe3cc;
+  --color-outline: #e3dbc4;
+  --color-tint: #fffbee;
+  --color-row: #fffdf6;
   --color-band-ink: #08232b;
   /* ราคาขีดฆ่า (ราคาปกติของเซ็ต) · จางกว่า muted ให้รู้ว่าเป็นราคาเดิม แต่ยังอ่านออก (3.9:1 บนพื้นขาว) */
   --color-strike: #5a7880;
@@ -42,19 +42,19 @@
   --shadow-card: 0 10px 30px rgb(11 43 51 / 0.06);
 
   /* ลายตกแต่งพื้นหลังของ hero */
-  --color-glow: #d6f5ff;
-  --color-glow-soft: #eafbff;
-  --color-glow-faint: #f0faff;
-  --color-dot: #bfe9f5;
-  --color-ring: #cfeaf2;
-  --color-ring-dashed: #9fddee;
-  --color-ring-faint: #dcf2f8;
+  --color-glow: #fff0bd;
+  --color-glow-soft: #fff6d6;
+  --color-glow-faint: #fff9e6;
+  --color-dot: #ffe08a;
+  --color-ring: #f5e3a6;
+  --color-ring-dashed: #f0cf6a;
+  --color-ring-faint: #fbefc6;
 
   /* ของบนพื้นเข้ม (การ์ดโปรตามฤดู, การ์ด SET, hero ของหน้า SET) */
   --color-dot-dark: #1f5360;
   --color-on-dark-soft: #c6dee4;
   /* พื้นอ่อนของการ์ด SET / โปรตลอดปี และตัวอักษรเล็กหัวการ์ด */
-  --color-set-wash: #f4fcff;
+  --color-set-wash: #fffaea;
   --color-eyebrow: #3e7784;
 
   /* ระยะขอบซ้ายขวาของทุก section: กว้างสุด 1180px แล้วจัดกึ่งกลาง */
@@ -72,6 +72,103 @@ html {
 body {
   background: #fff;
   color: var(--color-ink);
+}
+
+/*
+ * ธีมสี · ค่าใน @theme ด้านบนคือธีมเริ่มต้น (เหลือง ตาม docs/brand-ci.md)
+ * เลือกธีมตอน build ด้วย NEXT_PUBLIC_THEME=orange|orange-2|sunny|blue (ไม่ตั้ง = เหลือง) · ตัวแปรที่ธีมเปลี่ยนมีแค่ชุดสีแบรนด์กับพื้นอ่อนที่เอียงตามสีแบรนด์
+ * ตัวอักษร (ink, ink-soft, muted, eyebrow, link-hover) และพื้นเข้มเหมือนกันทุกธีม · ถ้าแก้ชุดสี ให้แก้ค่าใน src/og/render.tsx ด้วย
+ */
+/* ส้ม #fe6c1f เป็นสีหลัก · ตัวอักษรบนปุ่มต้องเป็น ink เท่านั้น (ขาวบนส้มได้ 2.85:1) */
+html[data-theme='orange'] {
+  --color-brand: #fe6c1f;
+  --color-line: #f1e4da;
+  --color-divider: #f3e9e1;
+  --color-divider-soft: #f7efe9;
+  --color-brand-wash: #fff0e6;
+  --color-brand-soft: #ffd3b8;
+  --color-footer: #fffaf6;
+  --color-card-line: #f0ded0;
+  --color-outline: #ead7c8;
+  --color-tint: #fff8f3;
+  --color-row: #fffbf8;
+  --color-glow: #ffe0cc;
+  --color-glow-soft: #fff0e6;
+  --color-glow-faint: #fff6ef;
+  --color-dot: #ffc29e;
+  --color-ring: #f8d5bf;
+  --color-ring-dashed: #fda772;
+  --color-ring-faint: #fbe4d6;
+  --color-set-wash: #fff6ef;
+}
+
+/* Sunny Beach: ใช้ครบ 5 สีของ palette · เหลือง #fdd85d (brand) · เหลืองเข้ม #fdc921 (brand-soft) · ครีม #fffdf7 (พื้นอ่อน) · ฟ้า #99d6ea และ #6798c0 (ลายตกแต่ง hero) · เฉดอื่นคำนวณเอง */
+html[data-theme='sunny'] {
+  --color-brand: #fdd85d;
+  --color-line: #ece6d4;
+  --color-divider: #f0ebdc;
+  --color-divider-soft: #f5f1e5;
+  --color-brand-wash: #fff7d9;
+  --color-brand-soft: #fdc921;
+  --color-footer: #fffdf7;
+  --color-card-line: #ebe3c9;
+  --color-outline: #e3dac0;
+  --color-tint: #fffdf7;
+  --color-row: #fffdf7;
+  --color-glow: #fff0b8;
+  --color-glow-soft: #fff7d9;
+  --color-glow-faint: #fffae6;
+  --color-dot: #99d6ea;
+  --color-ring: #99d6ea;
+  --color-ring-dashed: #6798c0;
+  --color-ring-faint: #cdeaf4;
+  --color-set-wash: #fffdf7;
+}
+
+/* ส้มอ่อน #ff9e3d · ตัวอักษรบนพื้น brand ใช้ ink (7.3:1) */
+html[data-theme='orange-2'] {
+  --color-brand: #ff9e3d;
+  --color-line: #f2e7da;
+  --color-divider: #f4ebe0;
+  --color-divider-soft: #f8f1e8;
+  --color-brand-wash: #fff2e3;
+  --color-brand-soft: #ffd9b0;
+  --color-footer: #fffaf4;
+  --color-card-line: #f0e2cf;
+  --color-outline: #ebdcc6;
+  --color-tint: #fff9f1;
+  --color-row: #fffbf6;
+  --color-glow: #ffe5c7;
+  --color-glow-soft: #fff2e3;
+  --color-glow-faint: #fff7ec;
+  --color-dot: #ffcc94;
+  --color-ring: #f8dcb9;
+  --color-ring-dashed: #ffb86b;
+  --color-ring-faint: #fce8d0;
+  --color-set-wash: #fff6ea;
+}
+
+/* ฟ้าเดิมก่อนเปลี่ยนมาใช้ CI (เก็บไว้เผื่อย้อนกลับ) */
+html[data-theme='blue'] {
+  --color-brand: #85e5ff;
+  --color-line: #e3eef1;
+  --color-divider: #e8f1f4;
+  --color-divider-soft: #edf5f7;
+  --color-brand-wash: #e6f9ff;
+  --color-brand-soft: #b6eeff;
+  --color-footer: #fbfeff;
+  --color-card-line: #dceef3;
+  --color-outline: #d6e8ed;
+  --color-tint: #f6fdff;
+  --color-row: #fafdfe;
+  --color-glow: #d6f5ff;
+  --color-glow-soft: #eafbff;
+  --color-glow-faint: #f0faff;
+  --color-dot: #bfe9f5;
+  --color-ring: #cfeaf2;
+  --color-ring-dashed: #9fddee;
+  --color-ring-faint: #dcf2f8;
+  --color-set-wash: #f4fcff;
 }
 
 /*

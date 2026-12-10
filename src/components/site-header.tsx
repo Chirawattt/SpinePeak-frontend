@@ -9,7 +9,7 @@ import { SiteNav } from '@/components/site-nav'
 export function SiteHeader() {
   const nav = catalog.landing().nav
   return (
-    <header id="site-header" className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-divider bg-white/95 px-gutter py-3 backdrop-blur-sm">
+    <header id="site-header" className="sticky top-0 z-20 flex items-center justify-between gap-4 border-b border-divider bg-white/95 px-gutter py-3 backdrop-blur-sm">
       <Link href="/" className="shrink-0">
         <Logo size={50} eager />
       </Link>
