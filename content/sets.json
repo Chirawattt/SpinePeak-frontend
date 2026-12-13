@@ -2,7 +2,7 @@
   {
     "code": "PR-01",
     "slug": "primary-p4-bundle",
-    "title": "วิทยาศาสตร์ ป.4 เนื้อหา + ตะลุยโจทย์",
+    "title": "SET: วิทยาศาสตร์ ป.4 เนื้อหา + ตะลุยโจทย์",
     "tagline": "เนื้อหา + ตะลุยโจทย์ ป.4 ครบในเซ็ตเดียว",
     "group": "prathom",
     "kind": "foundation",
@@ -16,7 +16,7 @@
   {
     "code": "PR-02",
     "slug": "primary-p5-bundle",
-    "title": "วิทยาศาสตร์ ป.5 เนื้อหา + ตะลุยโจทย์",
+    "title": "SET: วิทยาศาสตร์ ป.5 เนื้อหา + ตะลุยโจทย์",
     "tagline": "เนื้อหา + ตะลุยโจทย์ ป.5 ครบในเซ็ตเดียว",
     "group": "prathom",
     "kind": "foundation",
@@ -30,7 +30,7 @@
   {
     "code": "PR-03",
     "slug": "primary-p6-bundle",
-    "title": "วิทยาศาสตร์ ป.6 เนื้อหา + ตะลุยโจทย์",
+    "title": "SET: วิทยาศาสตร์ ป.6 เนื้อหา + ตะลุยโจทย์",
     "tagline": "เนื้อหา + ตะลุยโจทย์ ป.6 ครบในเซ็ตเดียว",
     "group": "prathom",
     "kind": "foundation",
@@ -44,7 +44,7 @@
   {
     "code": "PR-04",
     "slug": "primary-exercise-p4-p6-bundle",
-    "title": "ตะลุยโจทย์วิทยาศาสตร์ ป.4-6 (ข้อสอบ)",
+    "title": "ตะลุยโจทย์: วิทยาศาสตร์ ป.4-6 (ข้อสอบ)",
     "tagline": "ตะลุยโจทย์วิทย์ ป.4-6 รวม 385 ข้อ เฉลยละเอียด",
     "group": "prathom",
     "kind": "practice",
@@ -59,7 +59,7 @@
   {
     "code": "PR-05",
     "slug": "primary-science-p4-p6-bundle",
-    "title": "เนื้อหาประถม ป.4-6",
+    "title": "SET: เนื้อหาประถม ป.4-6",
     "tagline": "เนื้อหาวิทย์ ป.4-6 ครบ 3 ชั้นปี",
     "group": "prathom",
     "kind": "foundation",
@@ -74,7 +74,7 @@
   {
     "code": "PR-06",
     "slug": "primary-complete-p4-p6-bundle",
-    "title": "เนื้อหา + ข้อสอบ ป.4-6",
+    "title": "SET ปรับพื้นฐาน: เนื้อหา + ข้อสอบ ป.4-6",
     "tagline": "เนื้อหา + ข้อสอบ ป.4-6 ครบจบในเซ็ตเดียว",
     "group": "prathom",
     "kind": "foundation",
@@ -92,7 +92,7 @@
   {
     "code": "PR-07",
     "slug": "m1-entrance-regular-complete-bundle",
-    "title": "สอบเข้า ม.1 ห้องทั่วไป: เนื้อหา + ตะลุยโจทย์ ป.4-6 + สอบเข้า ม.1 (ปกม่วง)",
+    "title": "SET สอบเข้า ม.1 ห้องทั่วไป: เนื้อหา + ตะลุยโจทย์ ป.4-6 + สอบเข้า ม.1 (ปกม่วง)",
     "tagline": "ครบสูตรเตรียมสอบเข้า ม.1 ห้องทั่วไป เนื้อหา + โจทย์ ป.4-6",
     "group": "prathom",
     "kind": "foundation",
@@ -111,7 +111,7 @@
   {
     "code": "PR-08",
     "slug": "m1-entrance-special-complete-bundle",
-    "title": "สอบเข้า ม.1 ห้องพิเศษ: เนื้อหา + ตะลุยโจทย์ ป.4-6 + สอบเข้า ม.1 จภ. (ปกชมพู)",
+    "title": "SET สอบเข้า ม.1 ห้องพิเศษ: เนื้อหา + ตะลุยโจทย์ ป.4-6 + สอบเข้า ม.1 จภ. (ปกชมพู)",
     "tagline": "ครบสูตรเตรียมสอบเข้า ม.1 ห้องพิเศษ แนว จภ.",
     "group": "prathom",
     "kind": "foundation",
@@ -162,7 +162,7 @@
   {
     "code": "JH-01",
     "slug": "foundation-science-m1-m3-bundle",
-    "title": "ปรับพื้นฐาน ม.ต้น เหมาทุกเทอม",
+    "title": "SET ปรับพื้นฐาน: ม.ต้น เหมาทุกเทอม",
     "tagline": "ปรับพื้นฐานวิทย์ ม.1-3 ครบ 6 เทอม",
     "group": "mton",
     "kind": "foundation",
@@ -179,12 +179,12 @@
   },
   {
     "code": "JH-02",
-    "slug": "foundation-science-smte-nat-bundle",
-    "title": "ปรับพื้นฐาน ม.ต้น เหมาทุกเทอม + สอบเข้า ม.4 (SMTE) + สวช. ม.ต้น",
-    "tagline": "ปูพื้น ม.ต้น 6 เทอม + SMTE + สวช. ม.ต้น",
+    "slug": "m4-entrance-special-bundle",
+    "title": "SET สอบเข้า ม.4 ห้องพิเศษ: ปรับพื้นฐาน ม.ต้น + สอบเข้า ม.4 (SMTE) + ONET ม.3 + ชีววิทยา ม.ต้น",
+    "tagline": "สอบเข้า ม.4 ห้องพิเศษ ปูพื้น + SMTE + O-NET + ชีวะ ม.ต้น",
     "group": "mton",
     "kind": "foundation",
-    "price": 2490,
+    "price": 2790,
     "courseSlugs": [
       "foundation-science-m1-term-1",
       "foundation-science-m1-term-2",
@@ -193,32 +193,15 @@
       "foundation-science-m3-term-1",
       "foundation-science-m3-term-2",
       "m4-entrance-smte-science",
-      "nat-junior-science"
-    ]
-  },
-  {
-    "code": "JH-03",
-    "slug": "m4-entrance-special-bundle",
-    "title": "สอบเข้า ม.4 ห้องพิเศษ: ปรับพื้นฐาน ม.ต้น + สวช. ม.ต้น + ชีวะ ม.ต้น",
-    "tagline": "เตรียมสอบเข้า ม.4 ห้องพิเศษ ปูพื้น + สวช. + ชีววิทยา ม.ต้น",
-    "group": "mton",
-    "kind": "foundation",
-    "price": 2490,
-    "courseSlugs": [
-      "foundation-science-m1-term-1",
-      "foundation-science-m1-term-2",
-      "foundation-science-m2-term-1",
-      "foundation-science-m2-term-2",
-      "foundation-science-m3-term-1",
-      "foundation-science-m3-term-2",
-      "nat-junior-science",
+      "onet-m3-science",
       "biology-junior"
-    ]
+    ],
+    "coverImage": "/sets/m4-entrance-special-bundle.png"
   },
   {
     "code": "JH-04",
     "slug": "m4-entrance-regular-bundle",
-    "title": "สอบเข้า ม.4 ห้องธรรมดา: ปรับพื้นฐาน ม.ต้น + สวช. ม.ต้น + O-NET ม.3",
+    "title": "SET สอบเข้า ม.4 ห้องธรรมดา: ปรับพื้นฐาน ม.ต้น + สวช. ม.ต้น + O-NET ม.3",
     "tagline": "เตรียมสอบเข้า ม.4 ห้องธรรมดา ปูพื้น + สวช. + O-NET",
     "group": "mton",
     "kind": "foundation",
@@ -237,22 +220,22 @@
   },
   {
     "code": "JH-05",
-    "slug": "smte-nat-onet-bundle",
-    "title": "ตะลุยโจทย์ สอบเข้า ม.4 (SMTE) + สวช. ม.ต้น + O-NET ม.3",
-    "tagline": "ตะลุยโจทย์ SMTE + สวช. ม.ต้น + O-NET ม.3",
+    "slug": "m4-entrance-regular-practice-bundle",
+    "title": "ตะลุยโจทย์ สอบเข้า ม.4 ห้องธรรมดา: สวช. ม.ต้น + O-NET ม.3",
+    "tagline": "ตะลุยโจทย์ สวช. ม.ต้น + O-NET ม.3 สอบเข้า ม.4 ห้องธรรมดา",
     "group": "mton",
     "kind": "practice",
-    "price": 999,
+    "price": 599,
     "courseSlugs": [
-      "m4-entrance-smte-science",
       "nat-junior-science",
       "onet-m3-science"
-    ]
+    ],
+    "coverImage": "/sets/m4-entrance-regular-practice-bundle.png"
   },
   {
     "code": "JH-06",
     "slug": "smte-nat-onet-biojunior-bundle",
-    "title": "ตะลุยโจทย์ สอบเข้า ม.4 (SMTE) + สวช. ม.ต้น + O-NET ม.3 + ชีวะ ม.ต้น",
+    "title": "ตะลุยโจทย์ สอบเข้า ม.4 ห้องพิเศษ: สอบเข้า ม.4 (SMTE) + สวช. ม.ต้น + O-NET ม.3 + ชีวะ ม.ต้น",
     "tagline": "ตะลุยโจทย์ SMTE + สวช. + O-NET + ชีวะวิทยา ม.ต้น",
     "group": "mton",
     "kind": "practice",
@@ -268,7 +251,7 @@
   {
     "code": "HS-01",
     "slug": "foundation-biology-m4-m6-bundle",
-    "title": "ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม",
+    "title": "SET ปรับพื้นฐาน: ม.ปลาย เหมาทุกเทอม",
     "tagline": "ปรับพื้นฐานชีวะ ม.4-6 ครบ 6 เทอม",
     "group": "mplai",
     "kind": "foundation",
@@ -286,7 +269,7 @@
   {
     "code": "HS-02",
     "slug": "foundation-biology-assistant-teacher-bundle",
-    "title": "ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ครูผู้ช่วย เอกชีวะ",
+    "title": "SET ครูผู้ช่วย: ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ครูผู้ช่วย เอกชีวะ",
     "tagline": "ปูพื้นชีวะ ม.ปลาย 6 เทอม + ติวสอบครูผู้ช่วย",
     "group": "mplai",
     "kind": "foundation",
@@ -305,7 +288,7 @@
   {
     "code": "NAT-01",
     "slug": "nat-senior-bundle",
-    "title": "รวม สวช. ม.ปลาย (ชีวะ เคมี ฟิสิกส์)",
+    "title": "ตะลุยโจทย์: สวช. ม.ปลาย (ชีวะ เคมี ฟิสิกส์)",
     "tagline": "สวช. ม.ปลาย ครบ 3 วิชา ชีวะ เคมี ฟิสิกส์",
     "group": "mplai",
     "kind": "practice",
@@ -320,7 +303,7 @@
   {
     "code": "POSN-01",
     "slug": "posn-biology-61-68-bundle",
-    "title": "ตะลุยโจทย์ สอวน. 61,64,66-68",
+    "title": "ตะลุยโจทย์ สอวน.: สอวน.61,64,66-68",
     "tagline": "ตะลุยโจทย์ สอวน. ชีวะ 5 ปี รวม 500 ข้อ",
     "group": "mplai",
     "kind": "practice",
@@ -336,7 +319,7 @@
   {
     "code": "POSN-02",
     "slug": "foundation-biology-posn-bundle",
-    "title": "ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ตะลุยโจทย์ สอวน. 61,64,66-68",
+    "title": "SET สอวน.: ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ตะลุยโจทย์ สอวน. 61,64,66-68",
     "tagline": "ปูพื้นชีวะ 6 เทอม + ตะลุยโจทย์ สอวน. 5 ปี",
     "group": "mplai",
     "kind": "foundation",
@@ -358,7 +341,7 @@
   {
     "code": "AL-01",
     "slug": "a-level-biology-64-69-bundle",
-    "title": "ตะลุยโจทย์ A-Level ชีวะ 64-69",
+    "title": "ตะลุยโจทย์ A-Level: A-Level ชีวะ 64-69",
     "tagline": "ตะลุยโจทย์ A-Level ชีวะ ปี 64-69 รวม 270 ข้อ",
     "group": "mplai",
     "kind": "practice",
@@ -374,7 +357,7 @@
   {
     "code": "AL-02",
     "slug": "foundation-biology-a-level-bundle",
-    "title": "ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ตะลุยโจทย์ A-Level ชีวะ",
+    "title": "SET A-level: ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ตะลุยโจทย์ A-Level ชีวะ",
     "tagline": "ปูพื้นชีวะ 6 เทอม + ตะลุยโจทย์ A-Level",
     "group": "mplai",
     "kind": "foundation",
@@ -396,7 +379,7 @@
   {
     "code": "NS-01",
     "slug": "netsat-biology-65-68-bundle",
-    "title": "ตะลุยโจทย์ NETSAT 65-68",
+    "title": "ตะลุยโจทย์ NETSAT: NETSAT 65-68",
     "tagline": "ข้อสอบจริง NETSAT ชีวะ 4 ปี รวม 200 ข้อ",
     "group": "mplai",
     "kind": "practice",
@@ -412,7 +395,7 @@
   {
     "code": "NS-02",
     "slug": "foundation-biology-netsat-bundle",
-    "title": "ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ตะลุยโจทย์ NETSAT",
+    "title": "SET NETSAT: ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ตะลุยโจทย์ NETSAT",
     "tagline": "ปูพื้นชีวะ 6 เทอม + ตะลุยโจทย์ NETSAT",
     "group": "mplai",
     "kind": "foundation",
@@ -434,7 +417,7 @@
   {
     "code": "BC-01",
     "slug": "biocontest-bundle",
-    "title": "ตะลุยโจทย์ Biocontest + Biocontest Otter",
+    "title": "ตะลุยโจทย์ Biocontest: Biocontest + Biocontest Otter",
     "tagline": "Biocontest + Biocontest Otter รวม 220 ข้อ",
     "group": "mplai",
     "kind": "practice",
@@ -448,7 +431,7 @@
   {
     "code": "BC-02",
     "slug": "foundation-biology-biocontest-bundle",
-    "title": "ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ตะลุยโจทย์ Biocontest",
+    "title": "SET Biocontest: ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + ตะลุยโจทย์ Biocontest",
     "tagline": "ปูพื้นชีวะ 6 เทอม + ตะลุยโจทย์ Biocontest",
     "group": "mplai",
     "kind": "foundation",
@@ -464,5 +447,39 @@
       "biocontest-otter"
     ],
     "coverImage": "/sets/foundation-biology-biocontest-bundle.png"
+  },
+  {
+    "code": "IJSO-01",
+    "slug": "ijso-bundle",
+    "title": "ตะลุยโจทย์ IJSO: IJSO1 + IJSO2",
+    "tagline": "เฉลย IJSO 2 ชุด รวม 110 ข้อ พร้อมสรุปเนื้อหา",
+    "group": "mplai",
+    "kind": "practice",
+    "price": 699,
+    "courseSlugs": [
+      "ijso-biology",
+      "ijso-biology-2"
+    ],
+    "coverImage": "/sets/ijso-bundle.png"
+  },
+  {
+    "code": "IJSO-02",
+    "slug": "foundation-biology-ijso-bundle",
+    "title": "SET IJSO: ปรับพื้นฐาน ม.ปลาย เหมาทุกเทอม + IJSO1 + IJSO2",
+    "tagline": "ปูพื้นชีวะ 6 เทอม + ตะลุยโจทย์ IJSO 2 ชุด",
+    "group": "mplai",
+    "kind": "foundation",
+    "price": 2490,
+    "courseSlugs": [
+      "foundation-biology-m4-term-1",
+      "foundation-biology-m4-term-2",
+      "foundation-biology-m5-term-1",
+      "foundation-biology-m5-term-2",
+      "foundation-biology-m6-term-1",
+      "foundation-biology-m6-term-2",
+      "ijso-biology",
+      "ijso-biology-2"
+    ],
+    "coverImage": "/sets/foundation-biology-ijso-bundle.png"
   }
 ]

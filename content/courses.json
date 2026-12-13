@@ -352,7 +352,7 @@
     ],
     "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
     "setCodes": [
-      "JH-03",
+      "JH-02",
       "JH-06"
     ],
     "coverImage": "/courses/biology-junior.png",
@@ -383,8 +383,6 @@
     ],
     "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
     "setCodes": [
-      "JH-02",
-      "JH-03",
       "JH-04",
       "JH-05",
       "JH-06"
@@ -417,6 +415,7 @@
     ],
     "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
     "setCodes": [
+      "JH-02",
       "JH-04",
       "JH-05",
       "JH-06"
@@ -477,7 +476,6 @@
     "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
     "setCodes": [
       "JH-02",
-      "JH-05",
       "JH-06"
     ],
     "coverImage": "/courses/m4-entrance-smte-science.png",
@@ -518,7 +516,6 @@
     "setCodes": [
       "JH-01",
       "JH-02",
-      "JH-03",
       "JH-04"
     ],
     "coverImage": "/courses/foundation-science-m1-term-1.png",
@@ -556,7 +553,6 @@
     "setCodes": [
       "JH-01",
       "JH-02",
-      "JH-03",
       "JH-04"
     ],
     "coverImage": "/courses/foundation-science-m1-term-2.png",
@@ -597,7 +593,6 @@
     "setCodes": [
       "JH-01",
       "JH-02",
-      "JH-03",
       "JH-04"
     ],
     "coverImage": "/courses/foundation-science-m2-term-1.png",
@@ -641,7 +636,6 @@
     "setCodes": [
       "JH-01",
       "JH-02",
-      "JH-03",
       "JH-04"
     ],
     "coverImage": "/courses/foundation-science-m2-term-2.png",
@@ -682,7 +676,6 @@
     "setCodes": [
       "JH-01",
       "JH-02",
-      "JH-03",
       "JH-04"
     ],
     "coverImage": "/courses/foundation-science-m3-term-1.png",
@@ -723,7 +716,6 @@
     "setCodes": [
       "JH-01",
       "JH-02",
-      "JH-03",
       "JH-04"
     ],
     "coverImage": "/courses/foundation-science-m3-term-2.png",
@@ -738,7 +730,7 @@
     "subject": "biology",
     "instructorSlug": "kru-nam",
     "price": 399,
-    "saleMode": "standalone_only",
+    "saleMode": "standalone_and_set",
     "stats": {
       "questionCount": 60,
       "pdfPages": 27,
@@ -753,7 +745,10 @@
       "สรุปเนื้อหาท้ายข้อสอบ"
     ],
     "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
-    "setCodes": [],
+    "setCodes": [
+      "IJSO-01",
+      "IJSO-02"
+    ],
     "coverImage": "/courses/ijso-biology.png",
     "previewVideoUrl": "https://youtu.be/txFlWWvG_jk?si=BjRfaYhSYK45NVZs"
   },
@@ -766,7 +761,7 @@
     "subject": "biology",
     "instructorSlug": "kru-nam",
     "price": 399,
-    "saleMode": "standalone_only",
+    "saleMode": "standalone_and_set",
     "stats": {
       "questionCount": 50,
       "pdfPages": 63,
@@ -781,7 +776,10 @@
       "สรุปเนื้อหาท้ายข้อสอบ"
     ],
     "deliverables": "ไฟล์ PDF + คลิปวิดีโอ (ไม่จำกัดอายุ)",
-    "setCodes": [],
+    "setCodes": [
+      "IJSO-01",
+      "IJSO-02"
+    ],
     "coverImage": "/courses/ijso-biology-2.png"
   },
   {
@@ -939,7 +937,8 @@
       "POSN-02",
       "AL-02",
       "NS-02",
-      "BC-02"
+      "BC-02",
+      "IJSO-02"
     ],
     "coverImage": "/courses/foundation-biology-m4-term-1.png",
     "previewVideoUrl": "https://youtu.be/0Uxh2w6znJg?si=rhlyzLmOzZ3pZWrQ"
@@ -983,7 +982,8 @@
       "POSN-02",
       "AL-02",
       "NS-02",
-      "BC-02"
+      "BC-02",
+      "IJSO-02"
     ],
     "coverImage": "/courses/foundation-biology-m4-term-2.png",
     "previewVideoUrl": "https://youtu.be/_KXzw1DTX_4?si=49RCmlCAgXBVL5gG"
@@ -1027,7 +1027,8 @@
       "POSN-02",
       "AL-02",
       "NS-02",
-      "BC-02"
+      "BC-02",
+      "IJSO-02"
     ],
     "coverImage": "/courses/foundation-biology-m5-term-1.png",
     "previewVideoUrl": "https://youtu.be/MLe1ajqHaIU?si=bnkaqFVCSOW0Fahb"
@@ -1074,7 +1075,8 @@
       "POSN-02",
       "AL-02",
       "NS-02",
-      "BC-02"
+      "BC-02",
+      "IJSO-02"
     ],
     "coverImage": "/courses/foundation-biology-m5-term-2.png",
     "previewVideoUrl": "https://youtu.be/7TDsGs1KQd4?si=6R3rP6ZOht-Sl1kh"
@@ -1121,7 +1123,8 @@
       "POSN-02",
       "AL-02",
       "NS-02",
-      "BC-02"
+      "BC-02",
+      "IJSO-02"
     ],
     "coverImage": "/courses/foundation-biology-m6-term-1.png",
     "previewVideoUrl": "https://youtu.be/e2hI8bQRE1c?si=9rhGatN57h_cwosD"
@@ -1162,7 +1165,8 @@
       "POSN-02",
       "AL-02",
       "NS-02",
-      "BC-02"
+      "BC-02",
+      "IJSO-02"
     ],
     "coverImage": "/courses/foundation-biology-m6-term-2.png",
     "previewVideoUrl": "https://youtu.be/NtOztf-zlHU?si=xCXQI1K4PBTuv0dV"

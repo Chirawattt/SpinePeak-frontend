@@ -76,7 +76,7 @@
 
   "featured": [
     { "type": "set", "slug": "biocontest-bundle" },
-    { "type": "set", "slug": "foundation-science-smte-nat-bundle" },
+    { "type": "set", "slug": "m4-entrance-special-bundle" },
     { "type": "set", "slug": "m1-entrance-special-complete-bundle" }
   ],
 

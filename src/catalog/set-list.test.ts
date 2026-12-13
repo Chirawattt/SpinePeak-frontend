@@ -111,9 +111,9 @@ describe('parseSetFilters()', () => {
 
 // ตัวเลขของ content/ จริงวันนี้ · ถ้าชีตเพิ่มหรือลบ SET ให้แก้ตัวเลขในเทสต์นี้ตาม
 describe('setList() on the real content', () => {
-  it('counts 27 sets in all, 10 in ประถม, 6 in มัธยมต้น and 11 in มัธยมปลาย', () => {
+  it('counts 28 sets in all, 10 in ประถม, 5 in มัธยมต้น and 13 in มัธยมปลาย', () => {
     const count = (group?: 'prathom' | 'mton' | 'mplai') => realCatalog.setList(group ? { group } : {}).cards.length
-    expect([count(), count('prathom'), count('mton'), count('mplai')]).toEqual([27, 10, 6, 11])
+    expect([count(), count('prathom'), count('mton'), count('mplai')]).toEqual([28, 10, 5, 13])
   })
 
   it('shows a saving on every real set', () => {
