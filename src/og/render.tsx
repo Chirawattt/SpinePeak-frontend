@@ -9,11 +9,12 @@ import type { OgCard } from '@/catalog'
 export const OG_SIZE = { width: 1200, height: 630 }
 export const OG_CONTENT_TYPE = 'image/png'
 
-// สีแบรนด์ของ OG ต้องตรงกับธีมใน globals.css (satori ใช้ CSS variable ไม่ได้) · เลือกด้วย NEXT_PUBLIC_THEME เหมือนกัน
-const THEMES = { yellow: ['#FFD55E', '#FFF6D6'], orange: ['#FE6C1F', '#FFF0E6'], 'orange-2': ['#FF9E3D', '#FFF2E3'], sunny: ['#FDD85D', '#FFF7D9'], blue: ['#85E5FF', '#E6F9FF'] } as const
-const [BRAND, WASH] = THEMES[process.env.NEXT_PUBLIC_THEME as keyof typeof THEMES] ?? THEMES.yellow
-const INK = '#0B2B33'
-const STRIKE = '#4A6C75'
+// สีต้องตรงกับ token ใน globals.css (satori ใช้ CSS variable ไม่ได้)
+const BRAND = '#FFD55E'
+const WASH = '#FFF6D6'
+const INK = '#241D10'
+const EYEBROW = '#7A5900'
+const STRIKE = '#574B30'
 
 // อ่านครั้งเดียวต่อ process ไม่ใช่ทุกรูป (71 รูปตอน build)
 // satori อ่าน variable font ไม่ได้ (พังตอนอ่านตาราง glyph) จึงใช้ Anuphan 700 แบบ static แยกชุดอักษรไทยกับละติน (@fontsource/anuphan, OFL)
@@ -36,7 +37,7 @@ export async function renderOg(card: OgCard, siteName: string): Promise<ImageRes
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', flex: 1, justifyContent: 'center', background: '#FFFFFF', borderRadius: 32, marginTop: 28, padding: '36px 48px' }}>
-          {card.eyebrow && <div style={{ display: 'flex', fontSize: 30, fontWeight: 700, color: '#12707F', marginBottom: 14 }}>{card.eyebrow}</div>}
+          {card.eyebrow && <div style={{ display: 'flex', fontSize: 30, fontWeight: 700, color: EYEBROW, marginBottom: 14 }}>{card.eyebrow}</div>}
           <div style={{ display: 'flex', fontSize: titleSize, fontWeight: 700, lineHeight: 1.2, lineClamp: 3 }}>{card.title}</div>
           {card.tagline && <div style={{ display: 'flex', fontSize: 30, lineHeight: 1.5, color: STRIKE, marginTop: 14, lineClamp: 2 }}>{card.tagline}</div>}
 

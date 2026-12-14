@@ -1,4 +1,4 @@
-// โครงของหน้ารายละเอียด ใช้ร่วมกันระหว่างหน้าคอร์ส (หัวพื้นขาว) กับหน้า SET (หัวพื้นเข้ม)
+// โครงของหน้ารายละเอียด ใช้ร่วมกันระหว่างหน้าคอร์สกับหน้า SET
 
 import Image from 'next/image'
 import Link from 'next/link'
@@ -10,37 +10,12 @@ import { CoverBox } from '@/components/cover-box'
 import { Reveal, Stagger, StaggerItem } from '@/components/motion/reveal'
 import { cardVariants } from '@/components/ui/card'
 
-export type Tone = 'light' | 'dark'
-
-const TOP_TONE: Record<Tone, { section: string; dots: string; crumb: string; crumbHover: string; current: string; statLabel: string; statValue: string }> = {
-  light: {
-    section:
-      'border-b border-card-line bg-white bg-[radial-gradient(circle_at_96%_70%,var(--color-glow-soft)_0,transparent_40%),radial-gradient(circle_at_78%_6%,var(--color-glow-faint)_0,transparent_30%)]',
-    dots: 'bg-[radial-gradient(var(--color-dot)_1.4px,transparent_1.5px)] opacity-35',
-    crumb: 'text-muted',
-    crumbHover: 'hover:text-ink',
-    current: 'text-ink',
-    statLabel: 'text-muted',
-    statValue: '',
-  },
-  dark: {
-    section: 'bg-ink text-white',
-    dots: 'bg-[radial-gradient(var(--color-dot-dark)_1.4px,transparent_1.5px)] opacity-70',
-    crumb: 'text-[#9fc3cc]',
-    crumbHover: 'hover:text-white',
-    current: 'text-white',
-    statLabel: 'text-[#9fc3cc]',
-    statValue: 'text-white',
-  },
-}
-
 /**
  * ส่วนหัว: breadcrumb, ชื่อ (children), การ์ดราคา (aside) แถวตัวเลข และของต่อท้าย (after เช่น คลิปตัวอย่าง)
  * มือถือ: การ์ดราคาอยู่ต่อจากชื่อทันที เห็นราคาและปุ่มติดต่อโดยไม่ต้องเลื่อน · จอใหญ่: คอลัมน์ขวา
  * columns: ความกว้างคอลัมน์ขวาบนจอใหญ่ ยืดตามจอแบบ design (คอลัมน์ flex สองฝั่งแบ่งที่เหลือเท่ากัน)
  */
 export function DetailTop({
-  tone = 'light',
   columns = 'lg:grid-cols-[minmax(0,1fr)_calc(50%-112px)]',
   crumbs,
   current,
@@ -49,7 +24,6 @@ export function DetailTop({
   after,
   children,
 }: {
-  tone?: Tone
   columns?: string
   crumbs: NavLink[]
   current: string
@@ -58,24 +32,24 @@ export function DetailTop({
   after?: React.ReactNode
   children: React.ReactNode
 }) {
-  const t = TOP_TONE[tone]
   return (
-    <section className={`relative overflow-hidden ${t.section}`}>
+    // พื้นเน้นขาวแบบ hero หน้าแรก: แสงจางสองมุมบน ลายจุด แล้วไล่เป็นขาวช่วงล่าง
+    <section className="relative overflow-hidden border-b border-card-line bg-white bg-[radial-gradient(circle_at_6%_12%,var(--color-glow-soft)_0,transparent_34%),radial-gradient(circle_at_78%_6%,var(--color-glow-faint)_0,transparent_30%)]">
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className={`absolute inset-0 bg-size-[26px_26px] ${t.dots}`} />
-        {tone === 'dark' && <div className="absolute -top-[70px] -right-[70px] h-[280px] w-[280px] rounded-full border-[1.5px] border-[#1d4a55]" />}
+        <div className="absolute inset-0 bg-[radial-gradient(var(--color-dot)_1.4px,transparent_1.5px)] bg-size-[26px_26px] opacity-35" />
+        <div className="absolute inset-x-0 bottom-0 h-[60%] bg-linear-to-b from-transparent to-white to-85%" />
       </div>
 
-      <nav aria-label="breadcrumb" className={`relative px-gutter py-5 text-sm ${t.crumb}`}>
+      <nav aria-label="breadcrumb" className="relative px-gutter py-5 text-sm text-muted">
         {crumbs.map((crumb) => (
           <span key={crumb.href}>
-            <Link href={crumb.href} className={t.crumbHover}>
+            <Link href={crumb.href} className="hover:text-ink">
               {crumb.label}
             </Link>
             {' / '}
           </span>
         ))}
-        <span aria-current="page" className={t.current}>
+        <span aria-current="page" className="text-ink">
           {current}
         </span>
       </nav>
@@ -92,8 +66,8 @@ export function DetailTop({
             <dl className="flex flex-wrap content-start gap-x-7 gap-y-4">
               {stats.map((stat) => (
                 <div key={stat.label} className="flex flex-col-reverse">
-                  <dt className={`text-sm ${t.statLabel}`}>{stat.label}</dt>
-                  <dd className={`font-heading text-2xl font-bold ${t.statValue}`}>{stat.value}</dd>
+                  <dt className="text-sm text-muted">{stat.label}</dt>
+                  <dd className="font-heading text-2xl font-bold">{stat.value}</dd>
                 </div>
               ))}
             </dl>
@@ -105,36 +79,36 @@ export function DetailTop({
   )
 }
 
-export function DetailHeading({ title, tagline, tone = 'light' }: { title: string; tagline: string; tone?: Tone }) {
+export function DetailHeading({ title, tagline }: { title: string; tagline: string }) {
   return (
     <>
       <h1 className="mb-3.5 font-heading text-[clamp(28px,5.2vw,44px)] leading-[1.2] font-bold text-pretty">{title}</h1>
-      <p className={`max-w-[600px] text-lg leading-[1.75] ${tone === 'dark' ? 'text-on-dark-soft' : 'text-ink-soft'}`}>{tagline}</p>
+      <p className="max-w-[600px] text-lg leading-[1.75] text-ink-soft">{tagline}</p>
     </>
   )
 }
 
 /** คลิปตัวอย่างใต้แถวตัวเลข · id="preview" เป็นปลายทางของปุ่ม "ดูคลิปตัวอย่างฟรี" */
-export function PreviewClip({ preview, title, tone = 'light' }: { preview: CoursePreview; title: string; tone?: Tone }) {
+export function PreviewClip({ preview, title }: { preview: CoursePreview; title: string }) {
   return (
     <div id="preview" className="max-w-[600px] scroll-mt-[calc(var(--header-h)+16px)]">
       <div className="mb-3 flex items-baseline justify-between gap-4">
         <div className='flex flex-1 items-center justify-between'>
           <h2 className="font-heading text-[19px] font-semibold">{title}</h2>
-          {tone === 'light' && <p className="mt-0.5 text-sm text-muted">ดูคลิปตัวอย่างฟรี</p>}
+          <p className="mt-0.5 text-sm text-muted">ดูคลิปตัวอย่างฟรี</p>
         </div>
         {preview.channelUrl && (
           <a
             href={preview.channelUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className={`text-[14.5px] font-semibold ${tone === 'dark' ? 'text-brand hover:text-white' : 'hover:text-link-hover'}`}
+            className="text-[14.5px] font-semibold hover:text-link-hover"
           >
             ดูช่อง YouTube →
           </a>
         )}
       </div>
-      <div className={`relative aspect-video overflow-hidden rounded-2xl border bg-brand-wash shadow-card ${tone === 'dark' ? 'border-dot-dark' : 'border-card-line'}`}>
+      <div className="relative aspect-video overflow-hidden rounded-2xl border border-card-line bg-brand-wash shadow-card">
         <iframe
           src={preview.embedUrl}
           title={title}
@@ -263,7 +237,7 @@ export function TeacherAvatar({ photo, size = 64 }: { photo?: string; size?: 60 
     return (
       <div
         aria-hidden
-        className={`flex flex-none items-center justify-center rounded-full bg-[repeating-linear-gradient(135deg,var(--color-brand-wash),var(--color-brand-wash)_8px,#d4f2fb_8px,#d4f2fb_16px)] font-mono text-[10px] text-eyebrow ${box}`}
+        className={`flex flex-none items-center justify-center rounded-full bg-[repeating-linear-gradient(135deg,var(--color-brand-wash),var(--color-brand-wash)_8px,var(--color-brand-soft)_8px,var(--color-brand-soft)_16px)] font-mono text-[10px] text-eyebrow ${box}`}
       >
         รูปครู
       </div>

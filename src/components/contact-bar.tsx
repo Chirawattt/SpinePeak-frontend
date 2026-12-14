@@ -32,7 +32,7 @@ export function ContactBar({ title, price, children }: { title: string; price: s
     <div
       // ซ่อนอยู่ = กด / tab ไม่ได้ และโปรแกรมอ่านหน้าจอไม่อ่าน
       inert={!shown}
-      className={`fixed inset-x-0 bottom-0 z-20 flex items-center justify-between gap-3 border-t border-card-line bg-white px-gutter pt-3 pb-[max(12px,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgb(11_43_51/0.08)] transition-[translate,opacity] duration-300 ease-[cubic-bezier(.16,1,.3,1)] motion-reduce:transition-none md:hidden ${shown ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-full opacity-0'}`}
+      className={`fixed inset-x-0 bottom-0 z-20 flex items-center justify-between gap-3 border-t border-card-line bg-white px-gutter pt-3 pb-[max(12px,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgb(36_29_16/0.08)] transition-[translate,opacity] duration-300 ease-[cubic-bezier(.16,1,.3,1)] motion-reduce:transition-none md:hidden ${shown ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-full opacity-0'}`}
     >
       <div className="min-w-0">
         <div className="truncate text-[13.5px] text-muted">{title}</div>

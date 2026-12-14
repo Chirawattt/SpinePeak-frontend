@@ -11,8 +11,6 @@ const badge = cva("rounded-full font-semibold", {
       wash: "bg-brand-wash text-ink",
       ink: "bg-ink text-brand",
       outline: "border border-outline bg-white text-ink",
-      // ขอบอ่อนบนพื้นเข้ม (หัวหน้า SET)
-      onDark: "border-[1.5px] border-[#3e6b76] text-on-dark-soft",
     },
     size: {
       sm: "px-3 py-[5px] text-[12.5px]",

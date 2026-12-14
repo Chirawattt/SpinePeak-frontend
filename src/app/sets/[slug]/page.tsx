@@ -11,7 +11,7 @@ import { CoverBox } from '@/components/cover-box'
 import { ClosingBand, DetailHeading, DetailTop, PreviewClip, PriceCard, ReviewsCard, SectionTitle, TeacherAvatar } from '@/components/detail-page'
 import { Reveal, Stagger, StaggerItem } from '@/components/motion/reveal'
 
-// ตาม docs/design-set-detail.dc.html · hero พื้นเข้มเหมือนหน้ารายการ SET
+// ตาม docs/design-set-detail.dc.html · ยกเว้น hero ที่เปลี่ยนเป็นพื้นขาวเหมือนหน้าคอร์ส
 // build ทุก SET ล่วงหน้า slug ที่ไม่มีอยู่ขึ้น 404 · URL ใช้ slug ไม่ใช่รหัส SET (ADR 0002)
 export const dynamicParams = false
 
@@ -49,21 +49,20 @@ export default async function SetDetailPage({ params }: PageProps<'/sets/[slug]'
 function Top({ detail }: { detail: SetDetail }) {
   return (
     <DetailTop
-      tone="dark"
       crumbs={[
         { label: 'หน้าแรก', href: '/' },
         { label: 'คอร์สเรียน', href: '/courses' },
       ]}
       current={detail.title}
       stats={detail.stats}
-      after={detail.preview && <PreviewClip preview={detail.preview} title="คลิปตัวอย่างจาก SET นี้" tone="dark" />}
+      after={detail.preview && <PreviewClip preview={detail.preview} title="คลิปตัวอย่างจาก SET นี้" />}
       aside={<SetPriceCard detail={detail} />}
     >
       <div className="mb-4 flex flex-wrap gap-2">
         <Badge>SET · {detail.courseCount}</Badge>
-        <Badge variant="onDark">{detail.categoriesLabel}</Badge>
+        <Badge variant="outline">{detail.categoriesLabel}</Badge>
       </div>
-      <DetailHeading title={detail.title} tagline={detail.tagline} tone="dark" />
+      <DetailHeading title={detail.title} tagline={detail.tagline} />
     </DetailTop>
   )
 }
